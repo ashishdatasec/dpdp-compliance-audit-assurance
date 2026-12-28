@@ -31,7 +31,7 @@ Use this checklist before sharing the repository with a recruiter, prospective c
 - [ ] Scope, exclusions, sample sizes and limitations are visible.
 - [ ] Management responses are separate from the auditor's conclusion.
 - [ ] No client names, logos, personal data, raw evidence or confidential identifiers are published.
-- [ ] Fictional data is clearly labelled as fictional demonstration data.
+- [ ] All figures, sample sizes, identifiers, records, evidence references and outcomes are clearly labelled as independently created portfolio demonstration values, not client data or client results.
 - [ ] No sample result is described as an actual client outcome.
 - [ ] Credentials and engagement claims are accurate and supportable.
 - [ ] No certification, accreditation or legal-advice authority is implied.
