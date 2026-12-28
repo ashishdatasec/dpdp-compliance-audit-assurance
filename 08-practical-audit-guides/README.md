@@ -22,5 +22,7 @@ The examples show the questions I would ask and the evidence I would seek. The a
 - [Digital Personal Data Protection Act, 2023](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf)
 - [Digital Personal Data Protection Rules, 2025](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
 - [DPDP Act commencement notification G.S.R. 843(E)](https://egazette.gov.in/WriteReadData/2025/267647.pdf)
+- [DPDP Rules corrigendum G.S.R. 892(E)](https://indiacode.ecourtsindia.com/rules/corrigendum-to-digital-personal-data-protection-rules-2025-d95eb25b/)
+- [DPDP Act Removal of Difficulties Order, 2026, S.O. 5458(E)](https://egazette.gov.in/WriteReadData/2026/276885.pdf)
 
 **Important:** The Act and Rules have a phased commencement schedule. Before an engagement, I verify the provisions and rules in force on the assessment date, including any later Gazette notification or corrigendum. A readiness review of provisions not yet in force must be described as readiness work, not as a finding of a current statutory breach.
