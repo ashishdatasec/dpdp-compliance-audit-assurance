@@ -2,7 +2,7 @@
 
 This section demonstrates how I would take one business process through a privacy-control and DPDP readiness assessment: from process mapping and legal criteria to evidence testing, findings and reporting.
 
-**Confidentiality note:** Client names, client records, evidence and reports cannot be disclosed because of confidentiality obligations and signed NDAs. This portfolio workpaper demonstrates the audit approach and structure used in practice. Organisation labels, people, systems, evidence references, records and results shown here are not client data, are not copied from a client report and do not represent any client's compliance status.
+**Confidentiality note:** Client names, client records, evidence and reports are not disclosed because of confidentiality obligations and signed NDAs. This portfolio workpaper demonstrates the audit approach and documentation structure. All figures, sample sizes, organisation labels, people, systems, evidence references, records and outcomes shown here are independently created portfolio demonstration values. They are not client data, client evidence, extracts from client reports, or values copied, changed or derived from client records. They do not represent the results or compliance status of any client.
 
 ## Scenario
 
