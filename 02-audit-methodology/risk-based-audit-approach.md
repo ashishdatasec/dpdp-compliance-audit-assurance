@@ -1,29 +1,33 @@
 # Risk-Based Audit Approach
 
-## Planning factors
+I do not give every process the same level of attention. I focus the assessment on areas where a weakness could have a greater impact on people or the organisation.
 
-Prioritisation should consider:
-- Sensitivity and volume of personal data.
-- Number and type of individuals affected.
-- Processing purpose, scale and complexity.
-- Use of automated or high-impact processing.
-- External sharing, processors and cross-border flows.
-- Privileged access, internet exposure and security dependencies.
-- Previous incidents, complaints, audit issues and known control failures.
-- Regulatory applicability and contractual commitments.
+## What I consider when planning
 
-## Rating discipline
+- Type and sensitivity of personal data.
+- Number of people whose data is handled.
+- Purpose, scale and complexity of processing.
+- Use of automated decision-making or other high-impact processing.
+- Sharing with vendors, processors and other organisations.
+- Cross-border data flows.
+- Access to systems and sensitive information.
+- Previous incidents, complaints and unresolved audit issues.
+- Applicable legal, regulatory and contractual requirements.
 
-Use the organisation's approved risk methodology wherever available. If no method exists, agree a simple likelihood-and-impact scale before rating findings. Record the rationale, existing safeguards, evidence and assumptions.
+## Assessing risk
 
-Do not assign a rating only because a control document is missing. Consider whether the control exists in practice, the quality of available evidence and the potential impact of the gap.
+I use the organisation's approved risk-rating method where one is available. If there is no agreed method, I discuss and agree the likelihood and impact scale before rating findings.
 
-## Finding priority
+A missing policy or document does not automatically mean that a control has failed. I check whether the process is followed in practice and whether there is enough evidence to support that conclusion.
 
-Priority should reflect risk and urgency, not wording alone. Every material finding should identify:
-- The agreed requirement or control expectation.
-- What was observed and the evidence reference.
-- Why the gap matters.
-- Risk rating and rationale.
-- A practical recommendation.
-- Management owner and target date, once agreed.
+## What I record for a finding
+
+- The requirement or control being assessed.
+- What I found during the review.
+- The evidence reference.
+- The possible impact and the reason for the risk rating.
+- Existing controls or safeguards.
+- The action I recommend.
+- The management owner and target date, once agreed.
+
+The rating should explain the risk clearly. It should not be used just to make a report look more serious.
