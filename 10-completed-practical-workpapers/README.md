@@ -2,7 +2,7 @@
 
 This section turns the methodology and end-to-end walkthrough into completed working examples. It shows how I connect criteria, controls, evidence, samples, test results, exceptions, findings and reporting.
 
-**Confidentiality note:** The workpapers demonstrate the audit approach, documentation structure and testing discipline used in practice. Organisation labels, records, users, providers, evidence references, test results and conclusions shown here are not client data, are not extracts from any client's report and do not represent any client's compliance status. Client-specific material is withheld under confidentiality obligations and signed NDAs.
+**Confidentiality note:** Client identities, reports, engagement records, raw evidence and client-specific findings are not disclosed because of confidentiality obligations and signed NDAs. All figures, sample sizes, organisation labels, records, users, providers, evidence references, test results and outcomes shown in these workpapers are independently created portfolio demonstration values. They are not client data, client evidence, extracts from client reports, or values copied, changed or derived from client records. They do not represent the results or compliance status of any client.
 
 ## Start here
 
