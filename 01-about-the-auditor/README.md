@@ -4,7 +4,7 @@
 
 I am Ashish Kumar Jha. I have over 12 years of experience in IT infrastructure, cybersecurity, risk, compliance and project delivery. My work in data privacy includes DPDP and GDPR audit and readiness assignments.
 
-I have completed six company audit engagements. I keep client names, internal records and confidential findings private.
+I have completed six company audit engagements. Client identities, client reports, internal records, raw evidence and engagement-specific findings are withheld in this public portfolio because of confidentiality obligations and signed NDAs.
 
 ## Professional credentials
 
