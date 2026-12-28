@@ -1,12 +1,14 @@
 # End-to-End DPDP Audit Worked Example
 
-This section demonstrates how I would take one business process through an audit: from understanding the process and mapping personal data to requesting evidence, testing controls, recording an observation and preparing a management action.
+This section demonstrates how I would take one business process through a privacy-control and DPDP readiness assessment: from process mapping and legal criteria to evidence testing, findings and reporting.
 
-**Transparency:** The organisation, people, systems, evidence references and records in this worked example are fictional demonstration data. They are not from a client engagement and are not actual audit results. The purpose is to show the work product and reasoning expected from an auditor.
+**Transparency:** The organisation, people, systems, evidence references, records and test results in this worked example are fictional. They are not from a client engagement and are not actual audit results.
 
 ## Scenario
 
-A telecom service provider wants a focused review of its new customer onboarding and SIM activation process. The review covers the customer-facing collection journey, the internal customer management application and one service provider supporting document verification.
+A fictional telecom service provider wants a focused review of its new customer onboarding and SIM activation process. The review covers the customer-facing collection journey, the internal customer management application and one service provider supporting document verification.
+
+The readiness assessment date is 28 December 2026. The sample period is November 2026. The DPDP Act and Rules have phased commencement dates, so the example distinguishes provisions already in force from requirements scheduled to commence on 13 May 2027.
 
 ## Files in this example
 
@@ -16,9 +18,10 @@ A telecom service provider wants a focused review of its new customer onboarding
 4. [Control testing workpaper](04-control-testing-workpaper.md)
 5. [Worked finding and remediation](05-worked-finding-and-remediation.md)
 6. [Audit conclusion and reporting extract](06-audit-conclusion-and-report-extract.md)
+7. [DPDP legal criteria and commencement matrix](07-dpdp-legal-criteria-matrix.md)
 
 ## How to review the work
 
-Follow the files in order. The evidence references are consistent across the documents. The testing conclusion is limited to the sample and records described; it is not a statement about any real organisation or a whole population.
+Follow the files in order. Evidence references are linked to the tests and finding. The sample results are limited to the fictional records described. Open exceptions are not presented as confirmed findings.
 
-The legal criteria in a real engagement must be mapped to the provisions and Rules in force on the assessment date, the organisation's role and the specific processing activity. The example uses defined internal control criteria to demonstrate testing and does not declare a statutory breach.
+The legal matrix distinguishes statutory requirements, commencement dates and internal governance practices. It does not treat future DPDP provisions as current statutory obligations or declare a statutory breach.
