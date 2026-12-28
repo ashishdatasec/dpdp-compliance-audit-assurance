@@ -24,7 +24,7 @@ The review identified:
 - One open internal deletion exception where a selected record could not be traced to a completed deletion event in the supplied extract.
 - A need for legal-owner confirmation of the processing condition for each selected purpose.
 
-The selected notice version matched the approved copy. This limited result does not establish full Rule 3 readiness or coverage of all customer channels.
+The selected notice version matched the approved copy. This limited result does not establish full Rule 3 readiness or coverage of all customer channels. Event-level consent and withdrawal operation was not tested because the supplied evidence set did not include consent-event logs or a withdrawal transaction trace.
 
 ## 3. Legal criteria and timing
 
