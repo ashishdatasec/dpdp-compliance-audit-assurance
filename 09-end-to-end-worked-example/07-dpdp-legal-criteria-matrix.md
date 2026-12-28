@@ -1,0 +1,65 @@
+# 7. DPDP Legal Criteria and Commencement Matrix
+
+## 7.1 Legal position used in this worked example
+
+**Legal cut-off date:** 28 December 2026  
+**Primary instruments:** Digital Personal Data Protection Act, 2023; Digital Personal Data Protection Rules, 2025; commencement notifications issued on 13 November 2025.
+
+The Act and Rules have phased commencement. The date an instrument was enacted or published is not the same as the date every substantive obligation becomes enforceable.
+
+| Instrument / provision | Commencement position relevant to this assessment |
+|---|---|
+| DPDP Act Sections 2, 18–26, 35, 38–43 and Sections 44(1), 44(3) | Commenced 13 November 2025 |
+| DPDP Act Section 6(9) and Section 27(1)(d) | Commenced one year after publication: 13 November 2026 |
+| DPDP Act Sections 3–5, Sections 6(1)–(8) and 6(10), Sections 7–17, Sections 27 (except 27(1)(d)), 28–34, 36–37 and Section 44(2) | Scheduled to commence eighteen months after publication: 13 May 2027 |
+| DPDP Rules 1, 2 and 17–21 | Commenced on publication: 13 November 2025 |
+| DPDP Rule 4 | Commenced one year after publication: 13 November 2026 |
+| DPDP Rules 3, 5–16, 22–23 | Scheduled to commence eighteen months after publication: 13 May 2027 |
+
+**Audit implication:** The November 2026 sample period predates the commencement of most substantive Data Fiduciary obligations. The sample can demonstrate control design and readiness, and may be assessed against other laws or contractual requirements that were actually applicable. It must not be used to report a breach of DPDP provisions that had not yet commenced.
+
+## 7.2 Criteria mapping for this worked example
+
+The C-01 to C-06 references are internal audit criteria. The legal references below explain how they relate to the DPDP framework. They do not turn every internal control practice into a separate statutory duty.
+
+| Ref | Internal control criterion | DPDP legal mapping | Commencement / application | Audit treatment |
+|---|---|---|---|---|
+| C-01 | Maintain an approved description of personal data, purposes, systems, recipients and retention | The Act does not simply impose a GDPR Article 30-style RoPA by that label. An inventory supports assessment of duties such as Sections 5 and 8 and relevant Rules | Main duties scheduled for 13 May 2027 | Treat the inventory as a governance and audit tool. Do not report absence of a RoPA as a standalone DPDP breach without a specific applicable requirement |
+| C-02 | Present required privacy information at the relevant collection point | Section 5; Rule 3 specifies notice presentation, itemised personal data, specified purposes and access routes for withdrawal, rights and Board complaints | Section 5 and Rule 3 scheduled for 13 May 2027 | Test current design as readiness against future requirements; separately test any notice duties under other applicable laws |
+| C-03 | Document the processing condition for each purpose; record consent where relied upon | Sections 4, 6 and 7. Section 7 contains specific permitted legitimate uses; it is not a general legitimate-interests basis | Sections 4, 6(1)–(8), 6(10) and 7 scheduled for 13 May 2027. Section 6(9) commenced 13 November 2026 | Require purpose-by-purpose legal analysis. Do not assume all processing requires consent or that every business purpose qualifies under Section 7 |
+| C-04 | Limit and review access to onboarding records | Section 8(4) requires reasonable security safeguards; Rule 6 specifies safeguards including access controls, logs, monitoring and review | Section 8 and Rule 6 scheduled for 13 May 2027 | Access control is a sound security-control test and readiness area. Map any current obligations separately, including applicable sectoral or cybersecurity requirements |
+| C-05 | Identify third parties and govern processing through appropriate written terms | Section 8(1) retains Data Fiduciary responsibility for processing by it or on its behalf; Section 8(2) addresses engagement of Data Processors under a valid contract; Rule 6(1)(f) addresses security provisions in processor contracts | Section 8 and Rule 6 scheduled for 13 May 2027 | Assess the real role and service facts. Do not rely only on the contract label. Distinguish statutory requirements from recommended contract controls |
+| C-06 | Define retention and deletion responsibilities and retain evidence of execution | Section 8(7) addresses erasure when the purpose is no longer served unless retention is necessary for compliance with law. Rule 8 contains specified retention and erasure requirements | Section 8 and Rule 8 scheduled for 13 May 2027 | Map each record class, purpose and legal retention basis. Rule 8 is not one universal retention period for all data |
+
+## 7.3 Other provisions to scope where relevant
+
+| Topic | DPDP reference | Applicability note |
+|---|---|---|
+| Data Fiduciary accountability and processor responsibility | Section 8 | Applies when the relevant provision commences; identify the entity that determines purpose and means |
+| Personal data breach safeguards and notifications | Section 8(5)–(6), Rule 6 and Rule 7 | Rule 7 notification details are scheduled for 13 May 2027. Also assess current CERT-In, telecom-sector and contractual duties separately |
+| Erasure and retention | Section 8(7), Rule 8 | Rule 8(1) concerns specified classes and purposes in the Third Schedule. Rule 8(3) concerns data and logs for purposes specified in the Seventh Schedule; do not apply its one-year minimum universally |
+| Children | Section 9, Rules 10 and 12 | Check whether children’s data is processed and whether a specified exemption applies. Rule 10 verification requirements and relevant provisions are scheduled for 13 May 2027 |
+| Data Principal rights and grievance redressal | Sections 11–14, Rule 14 | Check applicable rights, procedures and timelines from the commencement date; do not substitute GDPR deadlines |
+| Significant Data Fiduciary | Section 10, Rule 13 | Additional duties apply only if the organisation is notified/designated as an SDF; do not assume every telecom company is an SDF |
+| Cross-border transfers | Section 16, Rule 15 | Do not describe the DPDP framework as a blanket data-localisation rule. Check government restrictions/orders and any separate sectoral requirements |
+| Exemptions | Section 17 and relevant Rules | Assess the exact conditions; do not assume an exemption based only on the organisation's industry or a broad purpose label |
+
+## 7.4 How I would apply this matrix in a live audit
+
+1. Fix the legal cut-off date and review period.
+2. Confirm the latest Act text, Rules, Gazette commencement notifications, amendments and orders.
+3. Identify the organisation's role for each processing activity: Data Fiduciary, Data Processor or another role under the facts.
+4. Identify the purpose, data categories, individuals, systems, recipients and locations.
+5. Determine whether each provision is in force and applies to the activity.
+6. Map other applicable requirements, including telecom/KYC, cybersecurity, contractual and sector-specific obligations.
+7. Separate current legal compliance testing from future-state readiness testing.
+8. Record the exact criterion, evidence, sample, result and limitation for every test.
+9. Obtain legal-owner confirmation for interpretation questions. An audit workpaper is not a legal opinion.
+
+## 7.5 Official legal sources
+
+- [Digital Personal Data Protection Act, 2023 — India Code PDF](https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf)
+- [Digital Personal Data Protection Rules, 2025 — Gazette of India, 13 November 2025](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
+- [DPDP Act commencement notification G.S.R. 843(E), 13 November 2025](https://egazette.gov.in/WriteReadData/2025/267647.pdf)
+
+**Maintenance note:** This matrix is accurate to the legal cut-off date stated above. Before using it for a later audit, check for subsequent Gazette notifications, amendments, directions, sector-specific requirements and relevant court decisions.
