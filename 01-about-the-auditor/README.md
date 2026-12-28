@@ -2,7 +2,9 @@
 
 ## Professional profile
 
-Ashish Kumar Jha is a project and delivery professional with 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery. His privacy work focuses on helping organisations understand their data processing, assess control implementation, identify gaps and plan practical improvements.
+I am Ashish Kumar Jha, a project and delivery professional with 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery. My privacy work focuses on helping organisations understand their data processing, assess control implementation, identify gaps and plan practical improvements.
+
+I have completed six company audit engagements. I respect client confidentiality and do not publish client identities, raw evidence or confidential engagement details.
 
 ## Professional credentials
 
@@ -11,7 +13,7 @@ Ashish Kumar Jha is a project and delivery professional with 12+ years of experi
 - ISO/IEC 42001 Lead Implementer and Lead Auditor
 - SAFe certification
 
-Credential details should be checked against the original certificates during formal due diligence. This profile does not imply accreditation or authority to issue certifications on behalf of a certification body.
+Credential details can be checked against the original certificates during formal due diligence. I do not claim accreditation or authority to issue certifications on behalf of a certification body.
 
 ## Relevant work areas
 
@@ -26,10 +28,10 @@ Credential details should be checked against the original certificates during fo
 - Risk registers, findings and remediation tracking
 - Stakeholder coordination and management reporting
 
-## Working principles
+## How I work
 
-**Evidence-led:** conclusions are linked to evidence and clearly stated limitations.  
-**Risk-based:** effort is directed towards material processing and higher-risk controls.  
-**Practical:** recommendations identify an action, accountable owner and expected outcome.  
-**Clear:** reports distinguish confirmed facts, gaps, risks, assumptions and open questions.  
-**Confidential:** client information is handled on a need-to-know basis and is not placed in this public portfolio.
+**Evidence-led:** I link conclusions to evidence and clearly state limitations.  
+**Risk-based:** I direct effort towards material processing and higher-risk controls.  
+**Practical:** I make recommendations actionable, with an owner and expected outcome.  
+**Clear:** I distinguish confirmed facts, gaps, risks, assumptions and open questions.  
+**Confidential:** I handle client information on a need-to-know basis and do not place it in this public portfolio.
