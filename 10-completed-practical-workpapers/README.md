@@ -1,0 +1,40 @@
+# Completed Practical Audit Workpapers
+
+This section turns the methodology and end-to-end walkthrough into completed working examples. It shows how I connect criteria, controls, evidence, samples, test results, exceptions, findings and reporting.
+
+**Scenario note:** Every organisation, record, user, provider, evidence item, test result and conclusion in this section is fictional demonstration data. It is not a client engagement, not an actual audit result and must not be presented as one.
+
+## Start here
+
+1. [Control-to-evidence matrix](control-to-evidence-matrix.csv) — links each criterion to its control objective, evidence, test and result.
+2. [Sample selection and testing register](sample-selection-and-testing-register.csv) — records the population, selection logic, sample and limitations.
+3. [Completed data inventory](completed-data-inventory.csv) — one process mapped end to end.
+4. [Vendor assessment workpaper](vendor-assessment-workpaper.md) — due diligence, contract, access and exit checks.
+5. [Notice and processing-condition workpaper](notice-and-processing-condition-workpaper.md) — notice comparison and purpose-by-purpose review.
+6. [Access and retention workpaper](access-and-retention-workpaper.md) — selected account and deletion testing.
+7. [Risk rating and finding quality guide](risk-rating-and-finding-quality-guide.md) — how I avoid unsupported risk ratings and findings.
+8. [Sample assessment report](sample-assessment-report.md) — management-facing report extract based on the same fictional workpapers.
+9. [Portfolio quality review checklist](portfolio-quality-review-checklist.md) — final quality checks before sharing or using the work sample.
+
+## Reference convention
+
+The workpapers use the same reference set as Section 09:
+
+- Evidence: EV-001 to EV-012.
+- Tests: T-01 to T-06.
+- Criteria: C-01 to C-06.
+- Data inventory entry: DI-001.
+- User samples: U-01 to U-05.
+- Retention samples: R-01 to R-03.
+- Provisional vendor observation: F-01.
+- Open access and internal deletion exceptions: EX-01 and EX-02.
+
+## How to interpret results
+
+- A missing document is not automatically a control failure.
+- An open exception is not automatically a finding.
+- A control result is limited to the evidence, population, period and sample tested.
+- Future DPDP requirements are assessed as readiness criteria before their commencement date, not as current statutory duties.
+- The legal criteria matrix in Section 09 governs the legal references used in this scenario.
+
+Use the workpapers as a method demonstration. For a live assignment, replace all sample data, confirm the legal cut-off date and criteria, validate the population and evidence, and retain client material only in the approved secure engagement repository.
