@@ -1,22 +1,22 @@
 # Sample DPDP Readiness Assessment Report
 
-<small>Fictional demonstration report — not an actual client report</small>
+<small>Portfolio report format — not a client report and not a representation of any client's compliance status</small>
 
 ## 1. Document control
 
 | Field | Detail |
 |---|---|
-| Organisation | Example Telecom Services (fictional) |
+| Organisation | Organisation not identified in this public portfolio |
 | Process | New customer onboarding and SIM activation |
 | Assessment cut-off | 28 December 2026 |
 | Sample period | 1–30 November 2026 |
 | Report status | Worked example |
 | Prepared by | Auditor work-sample format |
-| Classification | Public portfolio example using fictional data |
+| Classification | Public portfolio workpaper; no client data disclosed |
 
 ## 2. Executive summary
 
-A focused review was performed over one fictional customer onboarding process. The work covered data mapping, customer notice, purpose and processing-condition documentation, selected access controls, vendor oversight and retention/deletion traceability.
+This report format demonstrates how a focused review of a customer onboarding process can be documented. The work covered data mapping, customer notice, purpose and processing-condition documentation, selected access controls, vendor oversight and retention/deletion traceability.
 
 The review identified:
 - One provisional observation concerning vendor deletion assurance evidence, pending confirmation that a deletion/return event or periodic assurance requirement applied.
@@ -77,7 +77,7 @@ Owners and target dates are to be agreed. The remediation tracker should record 
 
 ## 9. Limitations
 
-This sample covers one process and limited samples only. It does not establish organisation-wide compliance, prove the operation of every control or provide legal advice. All data and results are fictional.
+This workpaper is limited to the process and records described in this portfolio. It does not establish organisation-wide compliance, prove the operation of every control or provide legal advice. The records and outcomes shown are not client data or client audit results.
 
 ## 10. Overall conclusion
 
