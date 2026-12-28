@@ -2,6 +2,8 @@
 
 <small>Portfolio report format — not a client report and not a representation of any client's compliance status</small>
 
+**Portfolio data note:** All figures, sample sizes, identifiers, records, evidence references and outcomes in this report are independently created portfolio demonstration values. They are not client data, client evidence, extracts from client reports, or values copied, changed or derived from client records.
+
 ## 1. Document control
 
 | Field | Detail |
