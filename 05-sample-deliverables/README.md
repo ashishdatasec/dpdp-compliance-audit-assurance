@@ -1,29 +1,29 @@
 # Sample Deliverables
 
-This section explains the structure and quality expected in an assessment report. It does not publish a real client's report, evidence, findings or compliance conclusion.
+A good audit report should make it easy for management to understand what was reviewed, what needs attention and what should happen next.
 
-## Suggested report structure
+I generally organise an assessment report as follows:
 
-1. Cover page, version control and confidentiality classification.
-2. Executive summary and overall assessment conclusion.
-3. Organisation context, objectives and assessment criteria.
-4. Scope, exclusions, period and limitations.
-5. Methodology, evidence sources and sampling approach.
-6. Summary of results by control area.
-7. Detailed findings with evidence references and risk rationale.
-8. Prioritised recommendations and management actions.
-9. Remediation roadmap, owners and target dates.
-10. Appendices: glossary, rating scale and evidence index.
+1. **Cover and document control:** Report title, organisation, version and date.
+2. **Executive summary:** Main observations and overall conclusion within the agreed scope.
+3. **Background and objective:** Why the assessment was carried out.
+4. **Scope:** Entities, processes, systems, locations, period and exclusions.
+5. **Approach:** Requirements considered, people consulted, evidence reviewed and samples checked.
+6. **Results:** Summary of the assessment by control area.
+7. **Findings:** Details of each issue, supporting evidence and risk.
+8. **Recommendations:** Actions that can address the identified gaps.
+9. **Action plan:** Agreed owners, priorities and target dates.
+10. **Appendices:** Terms, rating definitions and evidence index.
 
-## Example finding format
+## How I write up a finding
 
 **Finding reference:** F-XX  
-**Area:** Retention and disposal  
-**Requirement:** [Insert agreed legal, contractual or internal criterion]  
-**Observation:** [Insert verified condition supported by evidence]  
-**Evidence:** [Insert controlled evidence reference; do not include personal data]  
-**Risk:** [Explain realistic impact and rating rationale]  
-**Recommendation:** [State practical corrective action]  
-**Owner / target date:** [To be agreed with management]
+**Area:** Retention and deletion  
+**Requirement:** [Relevant legal, contractual or internal requirement]  
+**What I observed:** [Fact confirmed during the assessment]  
+**Evidence:** [Reference to evidence held securely for the engagement]  
+**Why it matters:** [Possible impact and risk-rating explanation]  
+**Recommended action:** [Practical step to address the issue]  
+**Action owner / target date:** [To be agreed with management]
 
-The placeholders above are not an actual finding. A finding must not be published as a client result unless facts, evidence and disclosure permission have been confirmed.
+The example above is a format only. It is not a finding from a client audit.
