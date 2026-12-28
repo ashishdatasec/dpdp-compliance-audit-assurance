@@ -1,10 +1,10 @@
 # Audit Toolkit
 
-The CSV files below are blank working templates. They contain no client data or actual audit results. Tailor fields, rating definitions, access controls and retention to the engagement.
+I use these registers to organise information during an assessment. They are blank templates; they do not contain client information or completed audit results.
 
 - [Data inventory template](data-inventory-template.csv)
 - [Findings register](findings-register.csv)
 - [Risk register](risk-register.csv)
 - [Remediation tracker](remediation-tracker.csv)
 
-Use unique references to connect inventory items, evidence, controls, findings, risks and actions. Store completed client versions in approved, access-controlled locations—not in this public repository.
+The templates can be changed to match the organisation's processes and risk-rating method. Keep completed copies in the secure engagement folder agreed with the client. Do not upload client records or personal data to this public repository.
