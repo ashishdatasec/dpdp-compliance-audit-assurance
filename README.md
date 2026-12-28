@@ -5,6 +5,8 @@ DPDP & GDPR Auditor | Privacy, Cybersecurity, Risk & Compliance
 
 This is my professional portfolio. It gives an overview of my experience, the way I conduct audits and the working documents I use during an assessment. I work with organisations on DPDP and GDPR audits, privacy readiness and remediation planning.
 
+The detailed guides, legal matrix and worked assessment in this repository are DPDP-focused. GDPR is part of my professional experience; each GDPR engagement is scoped and assessed separately against the GDPR and applicable national law. This repository is not presented as a complete GDPR control library or a completed GDPR audit report.
+
 ## Professional snapshot
 
 - 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery.
