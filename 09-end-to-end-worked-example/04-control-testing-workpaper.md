@@ -2,7 +2,7 @@
 
 ## 4.1 Testing summary
 
-The following results belong only to this fictional worked example. The legal commencement position is explained in the [DPDP Legal Criteria Matrix](07-dpdp-legal-criteria-matrix.md).
+The following results belong only to this portfolio workpaper and must not be interpreted as results from a client audit. The legal commencement position is explained in the [DPDP Legal Criteria Matrix](07-dpdp-legal-criteria-matrix.md).
 
 | Test ref | Control area | Procedure | Sample | Demonstration result |
 |---|---|---|---|---|
