@@ -17,7 +17,7 @@ All evidence references and descriptions below are fictional demonstration recor
 | EV-009 | Executed vendor agreement and data terms | Procurement / Legal | Current agreement | Checked service, instructions, confidentiality, security and exit terms |
 | EV-010 | Retention schedule | Records owner | Version 2.1 | Checked approval, trigger and period |
 | EV-011 | Deletion job report | Application owner | November 2026 | Checked job status, failures and selected record references |
-| EV-012 | Vendor deletion confirmation | Vendor owner | Not provided in this example | Recorded as unavailable; followed up with owner |
+| EV-012 | Vendor deletion confirmation | Vendor owner | Not provided as at assessment cut-off | Recorded as unavailable; follow-up and deletion-trigger confirmation remain pending |
 
 ## 3.2 Evidence validation record
 
