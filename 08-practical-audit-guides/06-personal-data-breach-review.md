@@ -4,7 +4,11 @@
 
 Assess whether the organisation can identify, report, assess, manage and document a personal data breach, including required communication and coordination with relevant parties.
 
-I first confirm the legal and regulatory requirements that apply to the organisation and the assessment date. I do not apply a GDPR notification timeline automatically to a DPDP review, or vice versa.
+## Legal timing note
+
+As at 28 December 2026, DPDP Act Section 8(6) and DPDP Rule 7 are scheduled to commence on 13 May 2027. Rule 7 sets out notification details, including communication to affected Data Principals without delay and staged reporting to the Board. Do not apply this future DPDP requirement as a current statutory breach test for an earlier period. Separately identify any CERT-In, telecom-sector, contractual or other incident-reporting duties that apply to the organisation and event.
+
+I confirm the legal and regulatory requirements that apply to the organisation and assessment date. I do not apply a GDPR notification timeline automatically to a DPDP review, or vice versa.
 
 ## 1. Understand the process
 
@@ -15,7 +19,7 @@ Ask the organisation to explain:
 - Who decides whether an event is a personal data breach.
 - Who assesses affected data, individuals and systems.
 - Who coordinates Legal, Privacy, Security, IT and business teams.
-- How the organisation decides whether notification is required.
+- How the organisation decides whether notification is required under each applicable regime.
 - How the organisation records decisions and communications.
 - How lessons learned and corrective actions are tracked.
 
@@ -43,8 +47,8 @@ For a selected case, trace:
 4. Assessment of personal data involved.
 5. Affected individuals, systems and processors.
 6. Decision on whether it meets the applicable breach definition.
-7. Notification assessment and approval.
-8. Communications made and supporting records.
+7. Notification assessment against each applicable legal regime and its timeline.
+8. Approval and communications made, with supporting records.
 9. Recovery, corrective actions and closure.
 
 If there has been no relevant incident, I may review a tabletop exercise or walk through a documented scenario. I record clearly that this is an exercise and not an actual incident.
