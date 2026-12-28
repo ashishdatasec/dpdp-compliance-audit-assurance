@@ -25,7 +25,7 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 | [07 – Engagement Process](07-engagement-process/README.md) | What clients can expect when working with me |
 | [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Practical approaches for data mapping, vendors, consent, retention, evidence, incidents and audit planning |
 | [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | One process from scope and legal criteria through evidence, testing and reporting |
-| [10 – Completed Practical Workpapers](10-completed-practical-workpapers/README.md) | Completed fictional workpapers, control-to-evidence matrix, sample testing registers and a sample report |
+| [10 – Completed Practical Workpapers](10-completed-practical-workpapers/README.md) | Completed portfolio workpapers, control-to-evidence matrix, testing registers and a specimen report format |
 
 ## Find answers by audit topic
 
@@ -52,9 +52,9 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 
 I adjust the assessment to the organisation's business, processing activities and agreed scope. I do not treat a policy document alone as proof that a control is working.
 
-## Confidentiality and sample data
+## Confidentiality and NDA
 
-I do not publish client names, logos, personal data, raw evidence, system identifiers or confidential findings. Section 09 and Section 10 contain fictional demonstration data. They show my method and workpaper structure; they are not actual client results and must not be read as evidence of a particular organisation's compliance.
+I have completed six company audit engagements. Client identities, client reports, engagement records, raw evidence, system identifiers and client-specific findings are not disclosed in this public portfolio because of confidentiality obligations and signed NDAs. The workpapers in Sections 09 and 10 demonstrate my audit approach, workpaper structure and the level of analysis used in practice. Their organisation labels, identifiers, records, evidence references, values and outcomes are not client data, are not extracts from any client's report and must not be treated as evidence of any client's compliance status. The approach and subject matter reflect my professional experience; all portfolio details are presented in a confidentiality-protective form.
 
 ## Contact
 
