@@ -23,6 +23,7 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 | [05 – Sample Deliverables](05-sample-deliverables/README.md) | Report structure and finding format |
 | [06 – Engagement Experience](06-engagement-experience/README.md) | An overview of my audit engagement experience |
 | [07 – Engagement Process](07-engagement-process/README.md) | What clients can expect when working with me |
+| [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Worked approaches for data mapping, vendors, consent, retention, evidence, incidents and a two-week audit |
 
 ## How I conduct an assessment
 
@@ -38,7 +39,7 @@ I adjust the assessment to the organisation's business, processing activities an
 
 ## Confidentiality
 
-I do not publish client names, logos, personal data, raw evidence, system identifiers or confidential findings. The templates in this repository are examples of working documents. They are not presented as the results of a particular client audit.
+I do not publish client names, logos, personal data, raw evidence, system identifiers or confidential findings. The templates and generic process walkthroughs in this repository are not presented as the results of a particular client audit.
 
 ## Contact
 
