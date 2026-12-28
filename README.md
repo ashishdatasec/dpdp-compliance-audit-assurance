@@ -25,6 +25,17 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 | [07 – Engagement Process](07-engagement-process/README.md) | What clients can expect when working with me |
 | [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Worked approaches for data mapping, vendors, consent, retention, evidence, incidents and a two-week audit |
 
+## Find answers by audit topic
+
+| If you want to understand... | Start here |
+|---|---|
+| How I identify personal data and map data flows | [Telecom data mapping and processing register](08-practical-audit-guides/01-telecom-data-mapping-and-processing-register.md) |
+| How I assess vendors, processors and DPAs | [Vendor and processor assessment](08-practical-audit-guides/02-vendor-and-processor-assessment.md) |
+| How I test consent, withdrawal, retention and rights requests | [Consent, retention and rights testing](08-practical-audit-guides/03-consent-retention-and-rights-testing.md) |
+| How I validate evidence and write findings | [Evidence validation and audit findings](08-practical-audit-guides/04-evidence-validation-and-audit-findings.md) |
+| How I plan a focused two-week assessment | [Two-week risk-based audit plan](08-practical-audit-guides/05-two-week-risk-based-audit-plan.md) |
+| How I review personal data breach handling | [Personal data breach review](08-practical-audit-guides/06-personal-data-breach-review.md) |
+
 ## How I conduct an assessment
 
 1. Understand the organisation, its services, data flows and the reason for the assessment.
