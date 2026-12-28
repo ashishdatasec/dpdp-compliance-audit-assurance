@@ -1,34 +1,34 @@
 # Audit Methodology
 
-The assessment method is risk-based and evidence-led. It is adapted to the organisation's role, size, processing activities, locations, technology and agreed objectives.
+I use a risk-based approach for DPDP and GDPR assessments. The work starts with understanding the organisation and its processing activities. The scope and level of testing are then agreed with the organisation.
 
-## Assessment stages
+## How I carry out an assessment
 
-1. **Understand context:** services, business model, entities, locations, data subjects and processing purposes.
-2. **Confirm scope:** systems, business units, third parties, locations, applicable requirements, exclusions and assessment period.
-3. **Plan:** stakeholders, interview schedule, evidence request, sampling and milestones.
-4. **Discover:** map personal data, collection points, uses, sharing, storage, access, retention and disposal.
-5. **Assess:** compare documented requirements and actual practices against agreed criteria.
-6. **Validate:** inspect appropriate records and system evidence, discuss exceptions and test selected controls.
-7. **Evaluate:** document gaps, impact, likelihood, existing safeguards and residual risk.
-8. **Report:** communicate scope, approach, limitations, findings and prioritised recommendations.
-9. **Follow up:** track agreed actions and validate closure evidence where included in scope.
+1. **Understand the business:** Learn about the services, business model, entities, locations and the people whose data is handled.
+2. **Agree the scope:** Confirm the business units, processes, systems, third parties, locations, applicable requirements and exclusions.
+3. **Plan the work:** Identify the people to meet, documents to review, evidence to request, samples to test and the expected timelines.
+4. **Understand data handling:** Trace how personal data is collected, used, shared, stored, accessed, retained and deleted.
+5. **Review controls:** Compare the organisation's policies and stated processes with what happens in practice.
+6. **Check the evidence:** Review records and relevant system evidence, discuss exceptions and test selected controls.
+7. **Record findings:** Explain the requirement, what I observed, the supporting evidence and the risk.
+8. **Report the results:** Present the findings and practical actions to the management team.
+9. **Follow up:** Track agreed actions and check closure evidence if follow-up is part of the assignment.
 
-## Assessment lenses
+## Areas I may review
 
-- Governance, accountability and roles
+- Privacy governance, accountability and responsibilities
 - Privacy notices and transparency
-- Purpose and lawful basis / permitted processing conditions
-- Consent and preference management, where applicable
-- Data inventory and processing records
+- Purpose of processing and applicable legal grounds or permitted conditions
+- Consent and preference management, where relevant
+- Data inventory and records of processing
 - Data minimisation and accuracy
 - Retention, deletion and archival
-- Data principal / data subject rights
-- Security safeguards and access management
-- Personal data breach management
-- Processor, vendor and cross-border arrangements
-- Training, monitoring and continual improvement
+- Data principal and data subject requests
+- Security controls and access management
+- Personal data breach handling
+- Vendors, processors and cross-border data flows
+- Staff awareness and ongoing monitoring
 
-## Legal and scope discipline
+## Applying the right requirements
 
-DPDP and GDPR requirements are not interchangeable. The assessment must identify which law applies to which entity, processing activity and data flow. Applicability and legal interpretations must be confirmed for the specific engagement and assessment date. This portfolio does not replace legal advice.
+DPDP and GDPR are different laws. I identify which requirements apply to the organisation and the processing activity being reviewed. The scope and assessment criteria should be agreed before testing begins.
