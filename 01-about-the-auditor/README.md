@@ -2,9 +2,9 @@
 
 ## Professional profile
 
-I am Ashish Kumar Jha, a project and delivery professional with 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery. My privacy work focuses on helping organisations understand their data processing, assess control implementation, identify gaps and plan practical improvements.
+I am Ashish Kumar Jha. I have over 12 years of experience in IT infrastructure, cybersecurity, risk, compliance and project delivery. My work in data privacy includes DPDP and GDPR audit and readiness assignments.
 
-I have completed six company audit engagements. I respect client confidentiality and do not publish client identities, raw evidence or confidential engagement details.
+I have completed six company audit engagements. I keep client names, internal records and confidential findings private.
 
 ## Professional credentials
 
@@ -13,25 +13,24 @@ I have completed six company audit engagements. I respect client confidentiality
 - ISO/IEC 42001 Lead Implementer and Lead Auditor
 - SAFe certification
 
-Credential details can be checked against the original certificates during formal due diligence. I do not claim accreditation or authority to issue certifications on behalf of a certification body.
+## Areas of work
 
-## Relevant work areas
+- DPDP and GDPR audits and readiness assessments
+- Data inventory and understanding of processing activities
+- Privacy policies, governance and accountability
+- Privacy notices, consent and purpose of processing
+- Data retention and deletion
+- Data principal and data subject requests
+- Personal data breach response
+- Vendor and processor reviews
+- Control testing and evidence review
+- Audit findings, risk assessment and remediation tracking
+- Working with business, technology, security and compliance teams
 
-- DPDP and GDPR readiness and audit support
-- Data inventory and processing activity understanding
-- Privacy governance, policies and procedures
-- Consent, notice, purpose and retention controls
-- Data principal / data subject request processes
-- Personal data breach response readiness
-- Third-party and processor oversight
-- Evidence-based control assessment
-- Risk registers, findings and remediation tracking
-- Stakeholder coordination and management reporting
+## My approach
 
-## How I work
+I first understand how the organisation works and what personal data it handles. I then agree the scope, review the relevant documents and records, speak with the people responsible for the processes and check selected controls.
 
-**Evidence-led:** I link conclusions to evidence and clearly state limitations.  
-**Risk-based:** I direct effort towards material processing and higher-risk controls.  
-**Practical:** I make recommendations actionable, with an owner and expected outcome.  
-**Clear:** I distinguish confirmed facts, gaps, risks, assumptions and open questions.  
-**Confidential:** I handle client information on a need-to-know basis and do not place it in this public portfolio.
+I explain findings in plain language, refer to the evidence and discuss practical steps to address the gaps. I also keep the organisation informed about the scope of the work and any limitations.
+
+Client information is handled confidentially and is not included in this public portfolio.
