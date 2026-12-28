@@ -1,8 +1,12 @@
 # Consent, Retention and Individual-Rights Testing
 
-## 1. Consent and privacy notice
+## Legal timing note
 
-I first identify which processing activities rely on consent and which rely on a permitted legitimate use or another applicable legal basis. I do not assume that every activity must use consent.
+The DPDP Act and Rules have phased commencement. As at 28 December 2026, most substantive duties discussed in this guide, including Sections 4–17 and Rules 3, 5–16, are scheduled to commence on 13 May 2027. A readiness assessment may test whether controls are being prepared, but must not report those future requirements as current statutory breaches. Check the legal criteria matrix and latest Gazette notifications for the assessment date.
+
+## 1. Consent and processing condition
+
+I first identify which processing activities rely on consent and which rely on a specific permitted use under Section 7. I do not assume that every activity must use consent. Section 7 is a defined set of certain legitimate uses; it is not a general GDPR-style legitimate-interests basis.
 
 For processing based on consent, I check whether the request is clear, specific, informed, unconditional and unambiguous, and whether it is supported by clear affirmative action. I also check whether the data and purpose are limited to what is necessary for that purpose.
 
@@ -11,7 +15,7 @@ For processing based on consent, I check whether the request is clear, specific,
 | Step | What I do | Evidence |
 |---|---|---|
 | Identify the flow | Select a relevant customer journey or processing activity | Process map, application screen |
-| Check the notice | Compare the notice with the actual data and purpose | Notice version, screen capture |
+| Check the notice | Compare the notice with the actual data and purpose; map to Section 5 and Rule 3 when applicable | Notice version, screen capture |
 | Check the choice | Confirm that the action represents a clear affirmative choice | Consent interface, configuration |
 | Trace the record | Select consent records and trace them to the customer and purpose | Consent log, timestamp, purpose code |
 | Test withdrawal | Submit or trace a withdrawal and check whether it is handled | Withdrawal record, workflow, system status |
@@ -29,10 +33,10 @@ Questions include:
 - Is the request linked to the correct individual and purpose?
 - Which systems and teams receive the instruction?
 - Are relevant processors instructed to stop processing?
-- Is any continued processing supported by another applicable legal requirement or permitted basis?
+- Is any continued processing supported by another applicable legal requirement or a specific permitted use?
 - Is the outcome recorded and communicated?
 
-I do not assume that withdrawal means every record must be erased immediately. Other legal requirements, legitimate uses, contract obligations or permitted processing may need to be considered by the organisation's legal team.
+I do not assume that withdrawal means every record must be erased immediately. Other legal requirements or a separate permitted basis may need to be considered by the organisation's legal team.
 
 ## 3. Retention and deletion
 
@@ -47,12 +51,15 @@ I test whether the organisation has defined retention periods and whether those 
 5. Trace the selected records through the deletion or disposal process.
 6. Review system logs, job reports, tickets or other evidence of completion.
 7. Check how backups, exports, archives and processor-held copies are addressed.
-8. Record exceptions and obtain the process owner's explanation.
+8. Map each retention rule to the exact applicable law and purpose.
+
+**Important DPDP distinction:** Section 8(7) and Rule 8 contain erasure and retention requirements, but Rule 8 does not create one universal retention period for every organisation and every record. Rule 8(1) applies to specified classes of Data Fiduciaries and corresponding purposes in the Third Schedule. Rule 8(3) sets a minimum one-year retention requirement for specified data and logs for purposes in the Seventh Schedule, subject to applicable law. Do not apply this one-year rule to all telecom customer data without checking its scope.
 
 ### Questions to ask
 
 - Who approves the retention period?
-- Is the period linked to a business purpose or legal requirement?
+- Is the period linked to a business purpose or a specific legal requirement?
+- Does the retention schedule identify the applicable law and trigger?
 - How are expired records identified?
 - Is deletion automated or manual?
 - Who reviews failed deletion jobs?
@@ -75,7 +82,7 @@ Possible tests:
 - Check whether the request required action by a processor or another team.
 - Verify that the register is complete by reconciling it to available intake channels.
 
-The applicable rights, response timelines and exceptions must be checked against the provisions and Rules in force for the assessment date.
+The applicable rights, response timelines and exceptions must be checked against Sections 11–14 and Rule 14, including their commencement status and the organisation's actual circumstances. Do not apply GDPR response deadlines to a DPDP assessment.
 
 ## 5. Evidence to request
 
