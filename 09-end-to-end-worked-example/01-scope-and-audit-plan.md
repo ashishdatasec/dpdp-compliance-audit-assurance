@@ -2,11 +2,11 @@
 
 ## 1.1 Scenario and objective
 
-**Organisation:** Example Telecom Services (fictional)  
+**Organisation:** Organisation not identified in this public portfolio  
 **Process:** New customer onboarding and SIM activation  
 **Review type:** Focused privacy-control and DPDP readiness assessment  
 **Readiness assessment date:** 28 December 2026  
-**Historical sample period:** 1–30 November 2026 (fictional)
+**Review period used in this portfolio workpaper:** 1–30 November 2026
 
 **Objective:** Assess the design and operation of selected privacy controls in the onboarding process, identify evidence gaps, and evaluate readiness for DPDP provisions scheduled to commence on 13 May 2027.
 
@@ -83,4 +83,4 @@ The samples are small, risk-based demonstration samples. They do not support sta
 
 ## 1.7 Important limitation
 
-The organisation, systems, people, evidence references, sample records and test results in this worked example are fictional. The work demonstrates an audit method. It does not establish an actual client's compliance status or a statutory breach.
+This portfolio workpaper demonstrates an audit method. Organisation labels, systems, people, evidence references, records and test results are not client data and do not establish any actual client's compliance status or a statutory breach.
