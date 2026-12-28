@@ -2,11 +2,11 @@
 
 This section demonstrates how I would take one business process through a privacy-control and DPDP readiness assessment: from process mapping and legal criteria to evidence testing, findings and reporting.
 
-**Transparency:** The organisation, people, systems, evidence references, records and test results in this worked example are fictional. They are not from a client engagement and are not actual audit results.
+**Confidentiality note:** Client names, client records, evidence and reports cannot be disclosed because of confidentiality obligations and signed NDAs. This portfolio workpaper demonstrates the audit approach and structure used in practice. Organisation labels, people, systems, evidence references, records and results shown here are not client data, are not copied from a client report and do not represent any client's compliance status.
 
 ## Scenario
 
-A fictional telecom service provider wants a focused review of its new customer onboarding and SIM activation process. The review covers the customer-facing collection journey, the internal customer management application and one service provider supporting document verification.
+This workpaper follows a representative telecom customer onboarding and SIM activation process to demonstrate the assessment approach. The review covers the customer-facing collection journey, the internal customer management application and one service provider supporting document verification.
 
 The readiness assessment date is 28 December 2026. The sample period is November 2026. The DPDP Act and Rules have phased commencement dates, so the example distinguishes provisions already in force from requirements scheduled to commence on 13 May 2027.
 
@@ -22,7 +22,7 @@ The readiness assessment date is 28 December 2026. The sample period is November
 
 ## How to review the work
 
-Follow the files in order. Evidence references are linked to the tests and observation. The sample results are limited to the fictional records described. Open exceptions are not presented as confirmed findings.
+Follow the files in order. Evidence references are linked to the tests and observation. The workpaper results are limited to the records and scope described here; they are not client results. Open exceptions are not presented as confirmed findings.
 
 The legal matrix distinguishes statutory requirements, commencement dates and internal governance practices. It does not treat future DPDP provisions as current statutory obligations or declare a statutory breach.
 
