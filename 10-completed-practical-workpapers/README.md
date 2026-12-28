@@ -2,7 +2,7 @@
 
 This section turns the methodology and end-to-end walkthrough into completed working examples. It shows how I connect criteria, controls, evidence, samples, test results, exceptions, findings and reporting.
 
-**Scenario note:** Every organisation, record, user, provider, evidence item, test result and conclusion in this section is fictional demonstration data. It is not a client engagement, not an actual audit result and must not be presented as one.
+**Confidentiality note:** The workpapers demonstrate the audit approach, documentation structure and testing discipline used in practice. Organisation labels, records, users, providers, evidence references, test results and conclusions shown here are not client data, are not extracts from any client's report and do not represent any client's compliance status. Client-specific material is withheld under confidentiality obligations and signed NDAs.
 
 ## Start here
 
@@ -16,7 +16,7 @@ This section turns the methodology and end-to-end walkthrough into completed wor
 8. [Sample findings register](sample-findings-register.csv) — records the provisional observation without treating it as a confirmed finding.
 9. [Sample risk register](sample-risk-register.csv) — records risk scenarios while ratings remain pending validation.
 10. [Sample remediation tracker](sample-remediation-tracker.csv) — proposed follow-up actions, clearly marked as not agreed.
-11. [Sample assessment report](sample-assessment-report.md) — management-facing report extract based on the same fictional workpapers.
+11. [Sample assessment report](sample-assessment-report.md) — management-facing report format showing how results are presented within the stated scope.
 12. [Portfolio quality review checklist](portfolio-quality-review-checklist.md) — final quality checks before sharing or using the work sample.
 
 ## Reference convention
@@ -40,4 +40,4 @@ The workpapers use the same reference set as Section 09:
 - Future DPDP requirements are assessed as readiness criteria before their commencement date, not as current statutory duties.
 - The legal criteria matrix in Section 09 governs the legal references used in this scenario.
 
-Use the workpapers as a method demonstration. For a live assignment, replace all sample data, confirm the legal cut-off date and criteria, validate the population and evidence, and retain client material only in the approved secure engagement repository.
+Use the workpapers to understand the assessment method and reporting structure. For each live assignment, confirm the legal cut-off date and criteria, validate the actual population and evidence, and retain client material only in the approved secure engagement repository.
