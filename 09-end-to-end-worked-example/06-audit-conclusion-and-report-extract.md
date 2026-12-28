@@ -4,7 +4,7 @@
 
 A focused privacy-control and DPDP readiness assessment was performed over the fictional new customer onboarding and SIM activation process. The work covered data mapping, customer notice, processing-condition documentation, selected access controls, vendor oversight and retention/deletion arrangements.
 
-The review used a process walkthrough, selected documents and sample-based testing. One formal demonstration finding was raised for vendor deletion assurance evidence not being available. Two separate open exceptions remained: one access-review exception and one internal deletion-traceability exception.
+The review used a process walkthrough, selected documents and sample-based testing. One provisional observation was recorded for vendor deletion assurance evidence not being available. It is not yet a final finding because the deletion trigger and evidence requirement still need confirmation. Two separate open exceptions also remained: one access-review exception and one internal deletion-traceability exception.
 
 The legal criteria matrix records which DPDP provisions were in force on the assessment date and which were scheduled to commence on 13 May 2027. This report extract does not treat future commencement requirements as current statutory obligations.
 
@@ -24,12 +24,12 @@ The legal mapping is based on the DPDP Act, 2023, the DPDP Rules, 2025 and the c
 | Privacy notice | Compared selected displayed notice with approved version | No difference identified in selected version; future Rule 3 readiness not fully concluded |
 | Processing condition | Reviewed purpose assessment and selected records | Legal owner confirmation required against the exact applicable condition |
 | Access | Sampled five accounts and checked review evidence | One open exception; account status not confirmed |
-| Vendor oversight | Reviewed one provider's due diligence and agreement | F-01: vendor deletion assurance evidence not available |
+| Vendor oversight | Reviewed one provider's due diligence and agreement | Provisional F-01: vendor deletion assurance evidence not available; trigger and requirement not yet confirmed |
 | Retention and deletion | Traced three selected records | One open exception; deletion status not established |
 
 ## 6.4 Finding and open-exception position
 
-**F-01** is limited to the absence of vendor deletion assurance evidence in the material supplied. It does not conclude that the vendor failed to delete data or that a DPDP statutory breach occurred.
+**F-01** is a provisional observation limited to the absence of vendor deletion assurance evidence in the material supplied. It must not be finalised as a finding unless follow-up confirms that a deletion/return event or periodic assurance obligation applied and that required evidence remains unavailable. It does not conclude that the vendor failed to delete data or that a DPDP statutory breach occurred.
 
 The T-04 access exception and T-06 internal deletion exception remain separate open items. They should be investigated and either closed with evidence or assessed as separate findings if a control failure is confirmed.
 
