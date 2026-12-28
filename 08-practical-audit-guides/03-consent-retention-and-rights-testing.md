@@ -6,7 +6,7 @@ The DPDP Act and Rules have phased commencement. As at 28 December 2026, most su
 
 ## 1. Consent and processing condition
 
-I first identify which processing activities rely on consent and which rely on a specific permitted use under Section 7. I do not assume that every activity must use consent. Section 7 is a defined set of certain legitimate uses; it is not a general GDPR-style legitimate-interests basis.
+I first identify which processing activities rely on consent and which rely on a specific permitted use under Section 7. I do not assume that every activity must use consent. Section 7 is a defined set of permitted uses; it is not a general GDPR-style legitimate-interests basis. In particular, Section 7(d) is limited to fulfilling a legal obligation to disclose information to the State or its instrumentalities. I do not treat every statutory obligation as a blanket basis for all related processing.
 
 For processing based on consent, I check whether the request is clear, specific, informed, unconditional and unambiguous, and whether it is supported by clear affirmative action. I also check whether the data and purpose are limited to what is necessary for that purpose.
 
