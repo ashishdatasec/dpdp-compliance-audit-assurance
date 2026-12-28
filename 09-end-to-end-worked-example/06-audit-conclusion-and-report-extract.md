@@ -2,7 +2,7 @@
 
 ## 6.1 Executive summary — demonstration extract
 
-A focused privacy-control and DPDP readiness assessment was performed over the fictional new customer onboarding and SIM activation process. The work covered data mapping, customer notice, processing-condition documentation, selected access controls, vendor oversight and retention/deletion arrangements.
+This report extract demonstrates how a focused privacy-control and DPDP readiness assessment of a customer onboarding and SIM activation process can be documented. The work covered data mapping, customer notice, processing-condition documentation, selected access controls, vendor oversight and retention/deletion arrangements.
 
 The review used a process walkthrough, selected documents and sample-based testing. One provisional observation was recorded for vendor deletion assurance evidence not being available. It is not yet a final finding because the deletion trigger and evidence requirement still need confirmation. Two separate open exceptions also remained: one access-review exception and one internal deletion-traceability exception.
 
@@ -12,7 +12,7 @@ The legal criteria matrix records which DPDP provisions were in force on the ass
 
 The review did not cover all business processes, systems, vendors, customer records or technical security controls. It was not a penetration test, legal opinion or certification assessment.
 
-The samples were small, risk-based demonstration samples and cannot be projected to the full population. The review period and evidence were fictional. The results do not represent an actual client audit or establish the compliance status of any real organisation.
+The records shown are limited to the stated workpaper scope and cannot be projected to a full organisational population. They are not client evidence, do not reproduce any client audit and do not establish the compliance status of any organisation.
 
 The legal mapping is based on the DPDP Act, 2023, the DPDP Rules, 2025 and the commencement notifications identified in the legal criteria matrix. A live engagement must re-check the latest Gazette notifications, amendments, sector-specific requirements and the organisation's actual processing activities.
 
