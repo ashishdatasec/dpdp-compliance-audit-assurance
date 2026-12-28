@@ -4,7 +4,7 @@
 
 Build a reliable view of where personal data enters the organisation, why it is used, where it moves, who can access it, which third parties receive it and how long it is kept.
 
-A processing register or RoPA-style inventory is a useful audit and governance tool. The DPDP Act does not simply import the GDPR Article 30 RoPA requirement by using the same label. I check the applicable DPDP duties and Rules, and use a structured inventory to support accountability, notices, security, retention, rights handling and vendor oversight.
+A processing register or RoPA-style inventory is a useful audit and governance tool. The DPDP Act does not simply import the GDPR Article 30 RoPA requirement by using the same label. I check the actual duties under the DPDP Act and Rules. A structured inventory supports the organisation in understanding its processing, notices, security, retention, rights handling and vendor oversight; it should not be described as a standalone DPDP statutory RoPA requirement unless a separate applicable law or direction requires it.
 
 ## 1. Start with the business process
 
@@ -32,11 +32,11 @@ These are scoping prompts, not an assertion that every organisation performs eac
 | Collection | What data is collected, from whom and through which channel? | Application form, app screens, KYC process |
 | Notice | What privacy information is shown at collection? | Notice version, screen capture, approval record |
 | Purpose | Why is each data item needed? | Process requirement, purpose statement |
-| Processing condition | Is the activity based on consent or a permitted legitimate use? | Consent flow or documented basis analysis |
+| Processing condition | Is the activity based on consent or a specific permitted use under Section 7? | Consent flow or documented Section 7 analysis |
 | Systems | Which applications and databases receive the data? | Application architecture, data-flow diagram |
 | Access | Which roles can view or change the data? | Role matrix, access review |
 | Sharing | Which internal teams and external processors receive it? | Interface list, vendor register, contracts |
-| Retention | What event starts the retention period? | Retention schedule, legal hold rules |
+| Retention | What event starts the retention period, and which law or purpose supports it? | Retention schedule, legal hold rules |
 | Deletion | How is data deleted from live systems, exports and backups? | Deletion workflow, job logs, exception records |
 | Ownership | Who is accountable for the process and the inventory entry? | Process owner confirmation |
 
