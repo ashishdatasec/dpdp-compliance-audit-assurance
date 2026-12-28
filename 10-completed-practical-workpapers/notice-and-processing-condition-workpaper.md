@@ -9,7 +9,7 @@
 - **Cut-off:** 28 December 2026.
 - **Sample:** One notice version and five selected onboarding records.
 
-All records and results are fictional demonstration data.
+The records and results shown are portfolio workpaper content, not client records or client audit results.
 
 ## 2. Notice comparison — T-02
 
