@@ -2,7 +2,7 @@
 
 ## 3.1 Evidence register
 
-All evidence references and descriptions below are fictional demonstration records. The references are used consistently in the test workpapers.
+The evidence references and descriptions below form a portfolio workpaper set. They demonstrate how evidence is indexed and linked to control tests; they are not client evidence or extracts from a client repository.
 
 | Evidence ref | Evidence requested / received | Source | Period / version | Validation performed |
 |---|---|---|---|---|
