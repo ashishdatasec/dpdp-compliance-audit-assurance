@@ -36,13 +36,15 @@ A vendor with access to identity and KYC records may need more attention than a 
 
 ## 3. Review the contract and data processing terms
 
-Check whether the agreement clearly addresses, as applicable:
+Section 8(2) of the DPDP Act provides for a Data Fiduciary to engage a Data Processor on its behalf under a valid contract. Section 8(1) also keeps the Data Fiduciary responsible for processing undertaken by it or on its behalf, subject to the Act. These provisions are scheduled to commence on 13 May 2027 under the commencement notification.
+
+For readiness, check whether the agreement clearly addresses, as applicable:
 
 - Service scope and permitted processing instructions.
 - Types of personal data and categories of individuals.
 - Confidentiality obligations.
 - Security safeguards and access restrictions.
-- Use and approval of sub-processors.
+- Use and management of sub-processors.
 - Support for rights requests and incident handling.
 - Breach notification and cooperation.
 - Retention, return and deletion at exit.
@@ -50,7 +52,7 @@ Check whether the agreement clearly addresses, as applicable:
 - Data location and transfer arrangements.
 - Change control and termination support.
 
-The exact terms must be assessed against the applicable law, contract and service model. I do not treat a generic DPA as automatically sufficient.
+The detailed contractual wording must be assessed against the final applicable law, contract and service model. Do not describe every suggested contract clause as a verbatim statutory requirement. I do not treat a generic DPA as automatically sufficient.
 
 ## 4. Test how the arrangement works
 
@@ -58,7 +60,7 @@ The exact terms must be assessed against the applicable law, contract and servic
 |---|---|---|
 | Vendor identification | Is the vendor recorded against the relevant process? | Vendor register, process inventory |
 | Due diligence | Was risk assessed before onboarding and periodically? | Assessment, approval, review date |
-| Contract | Do signed terms cover the relevant processing? | Executed agreement, DPA, schedules |
+| Contract | Do signed terms cover the relevant processing and valid instructions? | Executed agreement, DPA, schedules |
 | Access | Is vendor access approved and limited? | Access list, approval ticket, periodic review |
 | Sub-processors | Are they identified and managed? | Sub-processor list, approvals, notices |
 | Incidents | Can the vendor report and support investigation? | Incident clause, escalation test, incident records |
@@ -84,13 +86,13 @@ The role should be assessed from the actual facts and arrangement, not only from
 
 **Audit response:** I record the missing documents as an evidence gap, confirm whether the documents exist with Procurement or Legal, and establish the provider's actual access and processing role. I do not immediately conclude that no contract exists or that a legal breach has occurred.
 
-If the evidence confirms a control failure, I record the requirement, condition, evidence, risk and recommended action in the findings register.
+If the evidence confirms a control failure, I record the applicable requirement, condition, evidence, risk and recommended action. I distinguish a current contractual or control obligation from a DPDP provision that is not yet in force on the assessment date.
 
 ## 7. Expected working outputs
 
 - Reconciled vendor population for the agreed scope.
 - Vendor risk assessment.
-- Contract and DPA review record.
+- Contract and data-processing terms review record.
 - Sub-processor and data-location review.
 - Access and assurance testing record.
 - Findings and action tracker, where gaps are confirmed.
