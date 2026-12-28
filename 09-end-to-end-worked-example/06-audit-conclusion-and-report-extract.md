@@ -2,54 +2,64 @@
 
 ## 6.1 Executive summary — demonstration extract
 
-A focused review was performed over the fictional new customer onboarding and SIM activation process. The work covered data mapping, privacy notice, processing-condition documentation, selected access controls, vendor oversight and retention and deletion arrangements.
+A focused privacy-control and DPDP readiness assessment was performed over the fictional new customer onboarding and SIM activation process. The work covered data mapping, customer notice, processing-condition documentation, selected access controls, vendor oversight and retention/deletion arrangements.
 
-The work included a process walkthrough, review of selected documents and records, and sample-based control testing. One vendor deletion evidence gap and one access review exception required follow-up. The results were limited to the process, period, evidence and samples described in the workpapers.
+The review used a process walkthrough, selected documents and sample-based testing. One formal demonstration finding was raised for vendor deletion assurance evidence not being available. Two separate open exceptions remained: one access-review exception and one internal deletion-traceability exception.
 
-This extract does not represent an actual client audit conclusion.
+The legal criteria matrix records which DPDP provisions were in force on the assessment date and which were scheduled to commence on 13 May 2027. This report extract does not treat future commencement requirements as current statutory obligations.
 
 ## 6.2 Scope and limitations
 
-The review did not cover all business processes, systems, vendors, customer records or technical security controls. It was not a penetration test, legal opinion or certification assessment. The sample results cannot be treated as proof that all records or controls are effective or ineffective.
+The review did not cover all business processes, systems, vendors, customer records or technical security controls. It was not a penetration test, legal opinion or certification assessment.
 
-The final legal criteria for a live DPDP assessment must be checked against the Act, Rules, commencement notifications and other applicable requirements in force on the assessment date.
+The samples were small, risk-based demonstration samples and cannot be projected to the full population. The review period and evidence were fictional. The results do not represent an actual client audit or establish the compliance status of any real organisation.
+
+The legal mapping is based on the DPDP Act, 2023, the DPDP Rules, 2025 and the commencement notifications identified in the legal criteria matrix. A live engagement must re-check the latest Gazette notifications, amendments, sector-specific requirements and the organisation's actual processing activities.
 
 ## 6.3 Results summary
 
 | Area | Work performed | Demonstration status |
 |---|---|---|
 | Data mapping | Walkthrough and field / recipient comparison | Follow-up required for retention and provider deletion details |
-| Privacy notice | Compared selected notice with approved version | No difference identified in selected version |
-| Processing condition | Reviewed purpose assessment and selected records | Further legal criteria confirmation required |
-| Access | Sampled five accounts and checked review evidence | One exception requires confirmation |
-| Vendor oversight | Reviewed one provider's due diligence and agreement | Deletion evidence follow-up required |
-| Retention and deletion | Traced three selected records | One record not traceable in supplied deletion extract |
+| Privacy notice | Compared selected displayed notice with approved version | No difference identified in selected version; future Rule 3 readiness not fully concluded |
+| Processing condition | Reviewed purpose assessment and selected records | Legal owner confirmation required against the exact applicable condition |
+| Access | Sampled five accounts and checked review evidence | One open exception; account status not confirmed |
+| Vendor oversight | Reviewed one provider's due diligence and agreement | F-01: vendor deletion assurance evidence not available |
+| Retention and deletion | Traced three selected records | One open exception; deletion status not established |
 
-## 6.4 Report wording principles
+## 6.4 Finding and open-exception position
+
+**F-01** is limited to the absence of vendor deletion assurance evidence in the material supplied. It does not conclude that the vendor failed to delete data or that a DPDP statutory breach occurred.
+
+The T-04 access exception and T-06 internal deletion exception remain separate open items. They should be investigated and either closed with evidence or assessed as separate findings if a control failure is confirmed.
+
+## 6.5 Report wording principles
 
 I make sure the report:
 
 - States what was actually reviewed.
-- Identifies the period, sample and evidence references.
+- Identifies the assessment date, period, sample and evidence references.
+- States the legal commencement position for each requirement.
+- Separates current legal duties from future readiness criteria and internal controls.
 - Separates confirmed findings from open evidence requests.
-- Explains why each finding matters.
+- Explains why each finding matters without overstating the legal impact.
 - Includes management's response without changing the auditor's conclusion.
 - Identifies limitations and areas not tested.
 - Assigns actions and dates only after management agreement.
 
-## 6.5 What this work sample demonstrates
+## 6.6 What this work sample demonstrates
 
 This single process walkthrough demonstrates the sequence I use to:
 
 1. Understand a business process.
 2. Identify personal data and recipients.
 3. Build and validate a data inventory entry.
-4. Define criteria and plan samples.
-5. Request and validate evidence.
-6. Test selected controls.
-7. Follow up on exceptions.
-8. Write a balanced finding.
-9. Propose practical remediation.
+4. Map legal requirements and their commencement status.
+5. Define criteria and plan samples.
+6. Request and validate evidence.
+7. Test selected controls.
+8. Separate open exceptions from confirmed findings.
+9. Write a balanced finding and propose practical remediation.
 10. Present a conclusion with clear scope and limitations.
 
 It demonstrates an audit method and workpaper structure. It is not evidence of a completed client engagement.
