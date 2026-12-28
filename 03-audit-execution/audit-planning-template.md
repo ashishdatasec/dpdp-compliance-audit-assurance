@@ -1,58 +1,85 @@
 # Audit Planning Template
 
-Use this template to record the agreed plan. Complete the relevant sections with the organisation before starting the assessment.
+Complete and approve this plan before fieldwork. Use only the sections relevant to the engagement.
 
 ## 1. Engagement details
-
-- Organisation / entity:
+- Organisation / legal entity:
 - Engagement reference:
-- Main contact:
-- Auditor / assessment lead:
+- Engagement type: Advisory readiness / internal audit / independent assessment / other:
+- Intended users and purpose of report:
+- Engagement lead and team:
+- Main client contact:
 - Planned start and end dates:
-- Period under review:
+- Assessment period:
+- Legal and regulatory criteria cut-off date:
 
-## 2. Objective
-
-What does the organisation want to achieve through this assessment?
+## 2. Objective and criteria
+- Objective:
+- Applicable laws, sections, rules and commencement dates:
+- Other regulatory, sector, contractual and internal criteria:
+- Criteria register reference:
+- Legal interpretations requiring client Legal confirmation:
 
 ## 3. Scope
-
 - Business units and functions:
 - Services and processing activities:
-- Systems and locations:
-- Categories of personal data:
+- Systems, applications and locations:
 - Categories of individuals:
-- Vendors and other third parties:
-- Applicable laws, regulations and internal requirements:
+- Personal data categories:
+- Vendors, processors and sub-processors:
+- Data flows and cross-border access:
+- Included controls:
+- Exclusions and rationale:
 
-## 4. Exclusions and limitations
+## 4. Independence, conflicts and responsibilities
+- Conflict check completed by / date:
+- Identified threats and safeguards:
+- Client responsibilities:
+- Auditor responsibilities:
+- Evidence provision owner:
+- Factual review contact:
+- Management report recipient:
 
-List anything outside the agreed scope and explain any known limitations.
+## 5. Risk assessment and audit focus
+| Process / asset | Risk factors | Inherent risk | Existing controls | Residual risk | Planned testing |
+|---|---|---|---|---|---|
+| [Process] | [Factors] | [Rating / rationale] | [Controls] | [Rating / rationale] | [Test refs] |
 
-## 5. Risk areas and audit focus
+## 6. Sampling plan
+For each test record:
+- Test reference and control objective:
+- Population and source:
+- Period and extraction date:
+- Record count and completeness check:
+- Selection method and rationale:
+- Sample size and selected items:
+- Known limitations:
 
-Record the main risk areas and explain where more detailed testing is planned.
+## 7. People and schedule
+| Person / role | Discussion or evidence topic | Planned date | Owner | Status |
+|---|---|---|---|---|
+| [Name / role] | [Topic] | [Date] | [Owner] | [Status] |
 
-## 6. People and schedule
+## 8. Evidence and secure handling
+- Evidence request list reference:
+- Approved transfer and storage location:
+- Access restrictions:
+- Personal data minimisation / redaction:
+- Retention and secure disposal arrangements:
+- Evidence escalation route:
 
-| Person / role | Discussion topic | Planned date | Status |
-|---|---|---|---|
-| [Name / role] | [Topic] | [Date] | [Status] |
-
-## 7. Evidence and sampling
-
-List the evidence required, the person responsible for providing it, the period covered and the sample to be checked.
-
-## 8. Reporting and communication
-
-- Contact for factual review:
+## 9. Reporting and communication
+- Status update frequency:
 - Escalation contact:
 - Draft report date:
-- Management discussion date:
+- Factual validation date:
+- Management response due date:
 - Final report date:
+- Report limitations / distribution restrictions:
 
-## 9. Approval
-
-- Scope approved by:
+## 10. Approval and change control
+- Scope approved by / role:
 - Approval date:
-- Agreed changes to scope:
+- Client approval reference:
+- Changes to scope, criteria, timing or deliverables:
+- Change approval and date:
