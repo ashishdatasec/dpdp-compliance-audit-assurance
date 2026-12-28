@@ -1,18 +1,18 @@
 # Audit Execution
 
-This section contains reusable planning and testing aids. They are starting points, not a fixed checklist. Tailor them to the agreed scope and applicable requirements.
+I use the documents in this section to plan the assessment, request information and record control testing. I adjust them to suit the agreed scope rather than treating them as a fixed checklist.
 
-## Working paper discipline
+## Keeping audit records
 
-- Assign a unique reference to each evidence item and finding.
-- Record source, owner, date received, period covered and reviewer.
-- Separate evidence observed from explanations provided in meetings.
-- Record samples selected and the reason for selection.
-- Protect personal and confidential data; use controlled engagement storage.
-- Record limitations, unavailable evidence and items not tested.
-- Validate factual accuracy with the relevant process owner before final reporting.
+- Give each evidence item and finding a unique reference.
+- Record who provided the evidence, when it was received and which period it covers.
+- Keep meeting explanations separate from evidence that I have actually reviewed.
+- Record the samples checked and why they were selected.
+- Note any evidence that was unavailable or any checks that could not be completed.
+- Keep client information in the secure location agreed for the engagement.
+- Discuss factual observations with the relevant process owner before finalising the report.
 
-## Templates
+## Working documents
 
 - [Audit planning template](audit-planning-template.md)
 - [Evidence request list](evidence-request-list.md)
