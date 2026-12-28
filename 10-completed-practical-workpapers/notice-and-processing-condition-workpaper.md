@@ -37,6 +37,8 @@ I do not assume that all processing requires consent. I identify each purpose an
 
 The table does not assert that the five purposes share the same legal basis. Each must be separately assessed against the actual facts and applicable provisions.
 
+**Consent operating test limitation:** The supplied evidence set does not include a dedicated consent-event log or a withdrawal transaction trace. I therefore have not claimed that consent was successfully captured or withdrawn in operation. First identify which purpose, if any, actually relies on consent. For that purpose, request the event-level record showing the individual reference, purpose, notice version, affirmative action, timestamp and withdrawal status, then trace a selected withdrawal through relevant systems and processors. Do not create a consent test where the activity does not rely on consent.
+
 ## 4. Consent-specific checks where consent is relied upon
 
 For each consent-based purpose, the live test should check:
