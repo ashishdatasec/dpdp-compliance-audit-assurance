@@ -1,17 +1,27 @@
 # Audit Lifecycle
 
-This is the usual flow I follow. The sequence and level of detail may change depending on the organisation, the agreed scope and the time available.
+The sequence and depth of work depend on the agreed service, scope, risk, access to evidence and time available.
 
-| Stage | What I do | Typical output |
+| Stage | Key work | Required record / output |
 |---|---|---|
-| Initial discussion | Understand the organisation's requirement, concerns and expected outcome | Initial discussion notes |
-| Scope and planning | Agree entities, processes, systems, criteria, exclusions and timelines | Scope and audit plan |
-| Discovery | Understand data flows, teams, systems and third parties | Data-flow notes and inventory inputs |
-| Evidence review | Review relevant policies, records, contracts and selected system evidence | Evidence log |
-| Control assessment | Check whether controls are suitably designed and working in practice | Control testing records |
-| Findings review | Discuss observations, confirm facts and assess risk | Findings and risk registers |
-| Reporting | Explain the work performed, results, limitations and recommended actions | Assessment report |
-| Remediation | Agree actions, owners and due dates with management | Remediation tracker |
-| Follow-up | Review progress and check closure evidence, where included | Follow-up update |
+| 1. Enquiry and acceptance | Understand need, intended report use, service type, independence and conflicts | Enquiry record; conflict check; acceptance decision |
+| 2. Engagement agreement | Agree scope, criteria, deliverables, responsibilities, fees, timetable, confidentiality, data handling and limitations | Signed proposal / engagement letter |
+| 3. Scope and planning | Confirm entities, processes, systems, locations, period, exclusions, contacts and dependencies | Approved scope; criteria register; audit plan |
+| 4. Risk assessment | Identify high-risk processing and determine testing priorities | Risk assessment and sampling rationale |
+| 5. Discovery | Conduct interviews and process walkthroughs; map data flows and roles | Walkthrough notes; process map; inventory updates |
+| 6. Evidence collection | Request, receive, index and validate documents and system records securely | Evidence request log; evidence register |
+| 7. Control testing | Test design and operating effectiveness using defined populations, samples and procedures | Completed test workpapers; exception log |
+| 8. Findings validation | Confirm facts, applicable criteria, evidence, cause and impact; obtain process-owner comments | Validated findings; management responses |
+| 9. Reporting | State scope, method, criteria date, results, limitations and practical recommendations | Draft and final report |
+| 10. Remediation | Agree management actions, owners, priorities and target dates | Management-owned action plan |
+| 11. Follow-up | Verify agreed closure evidence when included in scope | Follow-up workpaper and status report |
 
-I keep a clear link between the requirement, the evidence reviewed, the finding and the recommended action.
+## Quality gates
+
+- No testing starts against an unapproved or unclear scope.
+- Each legal criterion is checked for applicability and commencement on the assessment date.
+- Every test has a defined population or a recorded reason why one could not be established.
+- Evidence references are traceable to the relevant test.
+- A missing document is not automatically treated as proof of a control failure.
+- Open exceptions are not presented as confirmed findings.
+- The final report is consistent with the workpapers and states all material limitations.
