@@ -45,7 +45,7 @@
 
 Section 8(5) and Rule 6 security safeguards, and Section 8(7) and Rule 8 retention/erasure, are scheduled to commence on 13 May 2027. They are readiness criteria at this assessment cut-off. Rule 6(1)(e) separately requires at least one year retention of relevant logs and personal data for its stated security-safeguard purposes; this sample has not tested that control. Other existing sectoral, contractual or cybersecurity duties must be mapped separately.
 
-Rule 8(1) applies only to the specific Data Fiduciary classes and purposes in the Third Schedule. Rule 8(3) is limited to the purposes in the Seventh Schedule, concerning specified State or State-instrumentality processing; it is not a general private-sector telecom retention rule. Separately, Rule 6(1)(e) requires at least one year retention of relevant logs and personal data for its stated security-safeguard purposes, not for every customer record. Confirm the exact rule, purpose, commencement date and other laws before recommending deletion.
+Rule 8(1) applies only to the specific Data Fiduciary classes and purposes in the Third Schedule. Rule 8(3) is limited to the purposes in the Seventh Schedule, covering specified State use purposes and assessment for notifying a Significant Data Fiduciary; it is not a general private-sector telecom retention rule. Separately, Rule 6(1)(e) requires at least one year retention of relevant logs and personal data for its stated security-safeguard purposes, not for every customer record. Confirm the exact rule, purpose, commencement date and other laws before recommending deletion.
 
 ## 5. Conclusion
 
