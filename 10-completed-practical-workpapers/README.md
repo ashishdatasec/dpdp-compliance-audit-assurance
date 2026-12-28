@@ -13,8 +13,11 @@ This section turns the methodology and end-to-end walkthrough into completed wor
 5. [Notice and processing-condition workpaper](notice-and-processing-condition-workpaper.md) — notice comparison and purpose-by-purpose review.
 6. [Access and retention workpaper](access-and-retention-workpaper.md) — selected account and deletion testing.
 7. [Risk rating and finding quality guide](risk-rating-and-finding-quality-guide.md) — how I avoid unsupported risk ratings and findings.
-8. [Sample assessment report](sample-assessment-report.md) — management-facing report extract based on the same fictional workpapers.
-9. [Portfolio quality review checklist](portfolio-quality-review-checklist.md) — final quality checks before sharing or using the work sample.
+8. [Sample findings register](sample-findings-register.csv) — records the provisional observation without treating it as a confirmed finding.
+9. [Sample risk register](sample-risk-register.csv) — records risk scenarios while ratings remain pending validation.
+10. [Sample remediation tracker](sample-remediation-tracker.csv) — proposed follow-up actions, clearly marked as not agreed.
+11. [Sample assessment report](sample-assessment-report.md) — management-facing report extract based on the same fictional workpapers.
+12. [Portfolio quality review checklist](portfolio-quality-review-checklist.md) — final quality checks before sharing or using the work sample.
 
 ## Reference convention
 
