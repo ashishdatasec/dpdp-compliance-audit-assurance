@@ -25,7 +25,7 @@ A checkbox that is pre-selected, bundled with unrelated purposes or not linked t
 
 ## 2. Withdrawal of consent
 
-Where consent is the basis, I check whether withdrawal is as easy as giving consent. I then trace what happens after withdrawal.
+Where consent is the basis, I check whether withdrawal is as easy as giving consent. I then trace what happens after withdrawal. Under the DPDP Act, the specific duty to cease processing and cause processors to cease after withdrawal is in Section 6(6), which is scheduled to commence on 13 May 2027. Section 6(9), which commenced on 13 November 2026, concerns registration of Consent Managers; it is not the withdrawal provision.
 
 Questions include:
 
