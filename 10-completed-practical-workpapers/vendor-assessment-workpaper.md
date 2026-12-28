@@ -3,13 +3,13 @@
 ## 1. Scope
 
 **Service:** Identity/document verification supporting new customer onboarding  
-**Provider reference:** VP-01 (fictional)  
+**Provider reference:** VP-01 (portfolio workpaper reference)  
 **Evidence:** EV-008 due diligence; EV-009 executed agreement; EV-012 deletion confirmation not supplied  
 **Test:** T-05  
 **Criteria:** C-05  
 **Assessment cut-off:** 28 December 2026
 
-All provider, contract and evidence details are fictional demonstration data.
+Provider, contract and evidence references are included to demonstrate the assessment method. They are not client details, contract extracts or client evidence.
 
 ## 2. Assessment record
 
