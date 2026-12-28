@@ -23,7 +23,8 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 | [05 – Sample Deliverables](05-sample-deliverables/README.md) | Report structure and finding format |
 | [06 – Engagement Experience](06-engagement-experience/README.md) | An overview of my audit engagement experience |
 | [07 – Engagement Process](07-engagement-process/README.md) | What clients can expect when working with me |
-| [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Worked approaches for data mapping, vendors, consent, retention, evidence, incidents and a two-week audit |
+| [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Practical approaches for data mapping, vendors, consent, retention, evidence, incidents and audit planning |
+| [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | One complete process walkthrough showing scope, evidence, testing, findings and reporting |
 
 ## Find answers by audit topic
 
