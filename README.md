@@ -24,7 +24,8 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 | [06 – Engagement Experience](06-engagement-experience/README.md) | An overview of my audit engagement experience |
 | [07 – Engagement Process](07-engagement-process/README.md) | What clients can expect when working with me |
 | [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Practical approaches for data mapping, vendors, consent, retention, evidence, incidents and audit planning |
-| [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | One complete process walkthrough showing scope, evidence, testing, findings and reporting |
+| [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | One process from scope and legal criteria through evidence, testing and reporting |
+| [10 – Completed Practical Workpapers](10-completed-practical-workpapers/README.md) | Completed fictional workpapers, control-to-evidence matrix, sample testing registers and a sample report |
 
 ## Find answers by audit topic
 
@@ -36,6 +37,8 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 | How I validate evidence and write findings | [Evidence validation and audit findings](08-practical-audit-guides/04-evidence-validation-and-audit-findings.md) |
 | How I plan a focused two-week assessment | [Two-week risk-based audit plan](08-practical-audit-guides/05-two-week-risk-based-audit-plan.md) |
 | How I review personal data breach handling | [Personal data breach review](08-practical-audit-guides/06-personal-data-breach-review.md) |
+| How I link legal criteria, evidence, testing and findings | [Control-to-evidence matrix](10-completed-practical-workpapers/control-to-evidence-matrix.csv) |
+| How a completed assessment report is structured | [Sample assessment report](10-completed-practical-workpapers/sample-assessment-report.md) |
 
 ## How I conduct an assessment
 
@@ -49,9 +52,9 @@ This is my professional portfolio. It gives an overview of my experience, the wa
 
 I adjust the assessment to the organisation's business, processing activities and agreed scope. I do not treat a policy document alone as proof that a control is working.
 
-## Confidentiality
+## Confidentiality and sample data
 
-I do not publish client names, logos, personal data, raw evidence, system identifiers or confidential findings. The templates and generic process walkthroughs in this repository are not presented as the results of a particular client audit.
+I do not publish client names, logos, personal data, raw evidence, system identifiers or confidential findings. Section 09 and Section 10 contain fictional demonstration data. They show my method and workpaper structure; they are not actual client results and must not be read as evidence of a particular organisation's compliance.
 
 ## Contact
 
