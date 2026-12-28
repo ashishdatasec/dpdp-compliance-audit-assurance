@@ -3,30 +3,30 @@
 **Ashish Kumar Jha**  
 DPDP & GDPR Auditor | Privacy, Cybersecurity, Risk & Compliance
 
-This portfolio introduces my professional background, audit approach, practical assessment toolkit and sample engagement documentation. It is intended for organisations exploring DPDP or GDPR audit, privacy readiness and remediation support, and for recruiters reviewing relevant experience.
+This is my professional portfolio. It presents my background, audit approach, practical assessment toolkit and sample working documentation. I use it to explain how I support organisations with DPDP and GDPR audits, privacy readiness assessments and remediation planning.
 
 ## Professional snapshot
 
 - 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery.
-- Six company audit engagements completed, as stated by the portfolio owner.
-- PMP; ISO/IEC 27001 Lead Auditor; ISO/IEC 42001 Lead Implementer and Lead Auditor; SAFe certification.
-- Focus areas include privacy governance, data inventory, third-party oversight, control assessment, evidence review, risk-based findings and remediation planning.
+- I have completed six company audit engagements. Client identities and confidential engagement details are not disclosed in this public portfolio.
+- Professional credentials: PMP; ISO/IEC 27001 Lead Auditor; ISO/IEC 42001 Lead Implementer and Lead Auditor; SAFe certification.
+- My focus areas include privacy governance, data inventory, third-party oversight, control assessment, evidence review, risk-based findings and remediation planning.
 
-Credentials and experience are presented as professional background; this portfolio does not claim accreditation, statutory appointment or certification-body authority.
+My credentials and experience are stated as professional background. I do not claim accreditation, statutory appointment or authority to issue certifications on behalf of a certification body.
 
-## Explore the portfolio
+## Explore my portfolio
 
 | Section | What it contains |
 |---|---|
-| [01 – About the Auditor](01-about-the-auditor/README.md) | Profile, experience and working principles |
-| [02 – Audit Methodology](02-audit-methodology/README.md) | Risk-based DPDP/GDPR assessment approach |
+| [01 – About the Auditor](01-about-the-auditor/README.md) | My professional profile, experience and working principles |
+| [02 – Audit Methodology](02-audit-methodology/README.md) | My risk-based DPDP/GDPR assessment approach |
 | [03 – Audit Execution](03-audit-execution/README.md) | Planning, evidence requests and control testing |
 | [04 – Audit Toolkit](04-audit-toolkit/README.md) | Reusable registers and working templates |
 | [05 – Sample Deliverables](05-sample-deliverables/README.md) | Report structure and sample finding format |
-| [06 – Engagement Experience](06-engagement-experience/README.md) | Six engagement case-study records, pending fact verification |
-| [07 – Engagement Process](07-engagement-process/README.md) | How an engagement is initiated and delivered |
+| [06 – Engagement Experience](06-engagement-experience/README.md) | Overview of my engagement experience, with confidential details withheld |
+| [07 – Engagement Process](07-engagement-process/README.md) | How I initiate and deliver an engagement |
 
-## How I approach an assessment
+## How I conduct an assessment
 
 1. Understand the organisation, services, data flows and assessment objectives.
 2. Agree the scope, applicable requirements, stakeholders and evidence plan.
@@ -36,11 +36,11 @@ Credentials and experience are presented as professional background; this portfo
 6. Present prioritised actions, owners and target dates for management review.
 7. Support remediation tracking and follow-up validation where agreed.
 
-The assessment is tailored to the organisation's role, processing activities, risk profile and agreed scope. A document review alone is not treated as proof that a control is operating effectively.
+I tailor each assessment to the organisation's role, processing activities, risk profile and agreed scope. I do not treat a document review alone as proof that a control is operating effectively.
 
 ## Confidentiality
 
-Client names, logos, personal data, raw evidence, system identifiers and confidential findings are not published here. Engagement-specific case studies will be added only after the facts are verified and disclosure is permitted. The templates in this repository are not representations of the results of any particular client engagement.
+I do not publish client names, logos, personal data, raw evidence, system identifiers or confidential findings. I share engagement-specific information only where the facts are verified and disclosure is permitted. The templates in this repository are examples of working documents, not representations of results from a particular client engagement.
 
 ## Contact
 
