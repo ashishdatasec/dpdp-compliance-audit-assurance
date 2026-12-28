@@ -5,11 +5,11 @@
 **Legal cut-off date:** 28 December 2026  
 **Primary instruments:** Digital Personal Data Protection Act, 2023; Digital Personal Data Protection Rules, 2025; commencement notifications issued on 13 November 2025.
 
-The Act and Rules have phased commencement. The date an instrument was enacted or published is not the same as the date every substantive obligation becomes enforceable.
+The Act and Rules have phased commencement. The date an instrument was enacted or published is not the same as the date every substantive obligation becomes enforceable. The Act text must also be read with the Digital Personal Data Protection (Removal of Difficulties) Order, 2026, S.O. 5458(E), which amended the wording of Section 9(1) and Section 10(2)(c)(ii) with effect from its Gazette publication on 6 October 2026. It did not change the commencement dates.
 
 | Instrument / provision | Commencement position relevant to this assessment |
 |---|---|
-| DPDP Act Sections 2, 18–26, 35, 38–43 and Sections 44(1), 44(3) | Commenced 13 November 2025 |
+| DPDP Act Sections 2, 18–26, 35, 38–43 and Sections 44(1), 44(3) | Commenced 13 November 2025; Sections 9(1) and 10(2)(c)(ii) wording subsequently amended by S.O. 5458(E), effective 6 October 2026 |
 | DPDP Act Section 6(9) and Section 27(1)(d) | Commenced one year after publication: 13 November 2026. Section 6(9) concerns registration of Consent Managers; it is not the consent-withdrawal cessation duty |
 | DPDP Act Sections 3–5, Sections 6(1)–(8) and 6(10), Sections 7–17, Sections 27 (except 27(1)(d)), 28–34, 36–37 and Section 44(2) | Scheduled to commence eighteen months after publication: 13 May 2027 |
 | DPDP Rules 1, 2 and 17–21 | Commenced on publication: 13 November 2025 |
@@ -41,7 +41,7 @@ The C-01 to C-06 references are internal audit criteria. The legal references be
 | Erasure and retention | Section 8(7), Rule 8 | Rule 8(1) concerns specified classes and purposes in the Third Schedule. Rule 8(3) is limited to the purposes in the Seventh Schedule (specified State or State-instrumentality processing); do not apply it as a general private-sector retention rule. Separately assess Rule 6(1)(e)'s one-year retention of relevant logs and personal data for its stated security-safeguard purposes |
 | Children | Section 9, Rules 10 and 12 | Check whether children’s data is processed and whether a specified exemption applies. Rule 10 verification requirements and relevant provisions are scheduled for 13 May 2027 |
 | Data Principal rights and grievance redressal | Sections 11–14, Rule 14; Section 8(9) and Rule 9 for published business contact details | Check applicable rights, procedures and timelines from the commencement date; do not substitute GDPR deadlines. Section 8(9) and Rule 9 are also scheduled for 13 May 2027 |
-| Significant Data Fiduciary | Section 10, Rule 13 | Additional duties apply only if the organisation is notified/designated as an SDF; do not assume every telecom company is an SDF |
+| Significant Data Fiduciary | Section 10, Rule 13 | Additional duties apply only if the organisation is notified/designated as an SDF; do not assume every telecom company is an SDF. Section 10(2)(c)(ii) now refers to a periodic “data audit” following S.O. 5458(E); this wording amendment does not bring Section 10 into force earlier |
 | Cross-border transfers | Section 16, Rule 15 | Do not describe the DPDP framework as a blanket data-localisation rule. Check government restrictions/orders and any separate sectoral requirements |
 | Exemptions | Section 17 and relevant Rules | Assess the exact conditions; do not assume an exemption based only on the organisation's industry or a broad purpose label |
 
@@ -62,5 +62,7 @@ The C-01 to C-06 references are internal audit criteria. The legal references be
 - [Digital Personal Data Protection Act, 2023 — India Code PDF](https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf)
 - [Digital Personal Data Protection Rules, 2025 — Gazette of India, 13 November 2025](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
 - [DPDP Act commencement notification G.S.R. 843(E), 13 November 2025](https://egazette.gov.in/WriteReadData/2025/267647.pdf)
+- [DPDP Rules corrigendum G.S.R. 892(E), 10 December 2025](https://indiacode.ecourtsindia.com/rules/corrigendum-to-digital-personal-data-protection-rules-2025-d95eb25b/)
+- [DPDP Act Removal of Difficulties Order, 2026, S.O. 5458(E)](https://egazette.gov.in/WriteReadData/2026/276885.pdf)
 
-**Maintenance note:** This matrix is accurate to the legal cut-off date stated above. Before using it for a later audit, check for subsequent Gazette notifications, amendments, directions, sector-specific requirements and relevant court decisions.
+**Maintenance note:** This matrix incorporates the Act, Rules, G.S.R. 892(E), G.S.R. 843(E) and S.O. 5458(E) available as at the stated legal cut-off date. Before using it for a later audit, check for subsequent Gazette notifications, amendments, directions, sector-specific requirements and relevant court decisions.
