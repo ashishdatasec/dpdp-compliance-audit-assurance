@@ -16,12 +16,14 @@ The readiness assessment date is 28 December 2026. The sample period is November
 2. [Process walkthrough and data mapping](02-process-walkthrough-and-data-mapping.md)
 3. [Evidence register and validation](03-evidence-register-and-validation.md)
 4. [Control testing workpaper](04-control-testing-workpaper.md)
-5. [Worked finding and remediation](05-worked-finding-and-remediation.md)
+5. [Provisional observation and remediation](05-worked-finding-and-remediation.md)
 6. [Audit conclusion and reporting extract](06-audit-conclusion-and-report-extract.md)
 7. [DPDP legal criteria and commencement matrix](07-dpdp-legal-criteria-matrix.md)
 
 ## How to review the work
 
-Follow the files in order. Evidence references are linked to the tests and finding. The sample results are limited to the fictional records described. Open exceptions are not presented as confirmed findings.
+Follow the files in order. Evidence references are linked to the tests and observation. The sample results are limited to the fictional records described. Open exceptions are not presented as confirmed findings.
 
 The legal matrix distinguishes statutory requirements, commencement dates and internal governance practices. It does not treat future DPDP provisions as current statutory obligations or declare a statutory breach.
+
+For completed registers, test records, risk-rating guidance and a management-facing report extract based on the same scenario, continue to [Section 10 — Completed Practical Workpapers](../10-completed-practical-workpapers/README.md).
