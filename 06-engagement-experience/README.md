@@ -1,7 +1,9 @@
 # Engagement Experience
 
-The portfolio owner has stated that six company audit engagements have been completed. Client identities and engagement-specific details are not published here.
+I have completed six company audit engagements. I do not disclose client identities or confidential engagement details in this public portfolio.
 
-The six records below are structured case-study templates. They are intentionally not filled with assumed sectors, scope, testing performed, findings, metrics or outcomes. Each case study must be completed from verified engagement records and reviewed for NDA, confidentiality and disclosure permission before publication.
+My experience is discussed at a high level here. I share specific scope, responsibilities, activities, evidence reviewed, findings and outcomes only when they are supported by engagement records and disclosure is permitted.
 
-This approach protects client confidentiality while keeping the portfolio accurate. A blank field is not evidence that an activity or result occurred.
+The audit methodology, execution approach and working templates in this repository show how I structure an assessment. They should not be read as claims that every listed activity or deliverable was part of each of my six engagements.
+
+For a discussion about relevant experience, please contact me through [LinkedIn](https://www.linkedin.com/in/infosecashish).
