@@ -4,7 +4,7 @@
 
 A customer starts an onboarding request through the provider's mobile application. The customer enters identity and contact information and submits the required verification documents. The application sends the information to the customer management system. A document verification provider receives the required documents through a controlled interface. After verification, the onboarding team reviews the result and activates the service.
 
-This is a fictional process narrative created for the worked example.
+This process walkthrough is included to demonstrate how data collection, use, sharing, storage and retention can be documented during an assessment. It is not a client process record.
 
 ## 2.2 Data-flow map
 
