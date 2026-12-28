@@ -1,9 +1,9 @@
-# Portfolio Disclaimer
+# Disclaimer
 
-This repository is provided to explain professional experience, assessment methods and example working templates. It is not legal advice, a legal opinion, a certification, an attestation of compliance or a guarantee of regulatory acceptance.
+This portfolio describes my professional experience and the way I approach DPDP and GDPR audit assignments. The checklists and registers are working templates. They need to be adjusted to the organisation and the scope of each assignment.
 
-An assessment conclusion depends on the agreed scope, applicable law, facts made available, evidence examined, sampling approach and assessment date. The organisation remains responsible for its legal obligations and management decisions. Obtain advice from qualified legal counsel where legal interpretation or formal legal advice is required.
+An audit or readiness review is based on the agreed scope, the requirements that apply, the information made available and the evidence reviewed at that time. It is not a legal opinion, certification or guarantee that an organisation will meet every regulatory requirement.
 
-Templates must be tailored and validated before operational use. Do not place personal data, credentials, confidential client information or production evidence in this public repository.
+The organisation remains responsible for its compliance decisions and actions. Where legal interpretation or legal advice is needed, it should take advice from qualified legal counsel.
 
-No client identity or engagement-specific result is disclosed without verification and permission.
+Please do not add personal data, client documents, confidential information or live audit evidence to this public repository.
