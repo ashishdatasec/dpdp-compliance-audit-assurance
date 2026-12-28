@@ -33,4 +33,4 @@ I first understand how the organisation works and what personal data it handles.
 
 I explain findings in plain language, refer to the evidence and discuss practical steps to address the gaps. I also keep the organisation informed about the scope of the work and any limitations.
 
-Client information is handled confidentially and is not included in this public portfolio.
+Client information is handled confidentially and is not included in this public portfolio. All figures, sample sizes, identifiers, records, evidence references and outcomes shown in the workpapers are independently created portfolio demonstration values, not client data, evidence or report extracts.
