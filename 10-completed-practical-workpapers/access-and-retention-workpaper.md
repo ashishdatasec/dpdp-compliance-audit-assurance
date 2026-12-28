@@ -5,7 +5,7 @@
 - **Access test:** T-04 / criteria C-04 / evidence EV-006 and EV-007.
 - **Retention test:** T-06 / criteria C-06 / evidence EV-010 and EV-011.
 - **Cut-off:** 28 December 2026.
-- **Scenario:** Fictional onboarding application and records.
+- **Workpaper context:** Customer onboarding application and records; no client system or record is identified.
 
 ## 2. Access test T-04
 
