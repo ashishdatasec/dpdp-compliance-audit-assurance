@@ -8,9 +8,9 @@ I distinguish between:
 - **Process evidence:** How the activity is expected to be performed.
 - **Operating evidence:** Records showing what actually happened.
 - **System evidence:** Relevant configuration, logs, reports or access records.
-- **Interview evidence:** Explanations provided by staff and process owners.
+- **Process-owner explanations:** Information provided by staff and control owners.
 
-An interview explanation helps me understand the process. It does not replace operating evidence where a control needs to be tested.
+A process-owner explanation helps me understand the activity. It does not replace operating evidence where a control needs to be tested.
 
 ## 2. Evidence validation steps
 
@@ -52,13 +52,13 @@ A signed review sheet alone may not prove that access was checked properly. I lo
 
 ## 4. Example: writing a finding
 
-The following is a generic worked example to show the structure of a finding. It is not a client audit result.
+The following is a separate generic format example. It is not part of the Section 09/10 worked scenario and is not a client audit result.
 
-**Finding reference:** F-01  
+**Finding reference:** EXAMPLE-F-01  
 **Area:** Vendor oversight  
 **Requirement / criterion:** The organisation's approved third-party control requires periodic review of vendors with access to personal data.  
 **Condition:** For the selected vendor sample, evidence of the scheduled review was not available at the time of testing.  
-**Evidence:** EV-014 (vendor register), EV-021 (contract schedule), EV-027 (review request and response log).  
+**Evidence:** EXAMPLE-EV-014 (vendor register), EXAMPLE-EV-021 (contract schedule), EXAMPLE-EV-027 (review request and response log).  
 **Risk:** Without a completed review, changes in vendor access, sub-processors or safeguards may not be identified in time.  
 **Recommendation:** Confirm the vendor population, complete the risk-based review, record the outcome and assign an owner and review date.  
 **Management response:** To be obtained from the organisation.  
