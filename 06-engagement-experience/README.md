@@ -1,6 +1,6 @@
 # Engagement Experience
 
-I have completed six company audit engagements. I do not disclose client identities or confidential engagement details in this public portfolio.
+I have completed six company audit engagements. I do not disclose client identities, client reports, engagement records, raw evidence or client-specific findings in this public portfolio because of confidentiality obligations and signed NDAs.
 
 My experience is discussed at a high level here. I share specific scope, responsibilities, activities, evidence reviewed, findings and outcomes only when they are supported by engagement records and disclosure is permitted.
 
