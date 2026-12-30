@@ -37,7 +37,7 @@ Credential titles are stated as held and supplied by me. The exact award wording
 
 An internal audit may be performed by an in-house team or an external consultant appointed to carry out work under the organisation's internal audit programme. It remains an internal audit when it operates under that internal assurance mandate and reporting arrangements.
 
-A statutory independent data audit under Section 10(2)(b) of the DPDP Act is a separate requirement for a Significant Data Fiduciary to appoint an independent data auditor. An external consultant conducting an internal audit or a general DPDP assessment should not be described as the statutory independent data auditor unless formally appointed and meeting the applicable requirements.
+A statutory independent data audit under Section 10(2)(b) of the DPDP Act is a separate requirement for a Significant Data Fiduciary to appoint an independent data auditor. Section 10 is scheduled to commence on 13 May 2027 and is not yet in force as at 30 December 2026. An external consultant conducting an internal audit or a general DPDP assessment should not be described as the statutory independent data auditor unless formally appointed and meeting the applicable requirements.
 
 An audit report is not a government certificate or regulator approval. It is an evidence-based report limited to the agreed scope, criteria and work performed.
 
