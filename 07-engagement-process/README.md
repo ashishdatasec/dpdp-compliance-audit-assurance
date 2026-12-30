@@ -2,44 +2,52 @@
 
 ## 1. Initial discussion and service fit
 
-We discuss the organisation's business, services, locations, personal data, key concerns, intended outcome and target dates. I clarify whether the requirement is a DPDP or GDPR readiness assessment, an audit, a gap assessment, training or a combination. I explain the difference between advisory work, an independent assessment and any statutory or regulator-mandated function.
+We discuss the organisation's business, services, locations, personal data, concerns, intended outcome and target dates. I clarify whether the requirement is:
+- an internal audit by the organisation's own team;
+- an internal audit outsourced to an external consultant under the internal audit programme;
+- an external DPDP/GDPR assessment or readiness review; or
+- a statutory independent data audit under Section 10(2)(b) of the DPDP Act, where the organisation is a Significant Data Fiduciary and makes the required appointment.
+
+These services are not interchangeable. An external consultant can conduct an internal audit when formally engaged under the organisation's internal audit mandate and reporting arrangements. That does not, by itself, make the consultant the statutory independent data auditor.
 
 ## 2. Conflict and engagement acceptance
 
-Before accepting, I consider independence, objectivity, competence, capacity and actual or potential conflicts. Any threat and safeguard is documented. I confirm the intended users and purpose of the report and do not promise certification, regulatory approval or a particular audit outcome.
+Before accepting, I consider independence, objectivity, competence, capacity and actual or potential conflicts. I document safeguards and confirm the intended users and purpose of the report. I do not promise certification, regulator approval or a particular audit outcome.
 
 ## 3. Requirements and proposal
 
-I request a draft scope or basic requirements. I then prepare a proposal covering:
-- objective and service type;
+I prepare a proposal covering:
+- objective, engagement type and mandate;
 - entities, business units, processes, systems and locations in scope;
 - applicable legal and other assessment criteria;
+- reporting line and independence arrangements;
 - methodology and sampling approach;
 - deliverables and report format;
-- estimated duration and dependencies;
-- responsibilities and information required from the client;
-- professional fees, payment milestones and applicable taxes;
+- duration, dependencies and client responsibilities;
+- fees, payment milestones and applicable taxes;
 - assumptions, exclusions and change control;
 - confidentiality, secure evidence handling and retention/disposal;
 - limitations, reliance, report distribution and terms.
 
-Duration and fees are confirmed only after the scope and complexity are understood.
+Duration and fees are confirmed after scope and complexity are understood.
 
-## 4. Engagement approval and mobilisation
+## 4. Approval and mobilisation
 
-Work starts after both sides approve the proposal / engagement letter and agree the required access, contacts, schedule, secure evidence-transfer method and escalation route. Scope changes are documented and approved before additional work is treated as in scope.
+Work starts after both sides approve the proposal or engagement letter and agree access, contacts, schedule, secure evidence transfer and escalation route. Scope changes are documented and approved.
 
 ## 5. Assessment delivery
 
-I conduct the agreed walkthroughs, document review, evidence validation and sample testing. I maintain an evidence log, issue log, decision log and status updates. I raise delays, access constraints and material issues early. Client information is kept in the agreed secure engagement repository and is not placed in the public portfolio.
+I conduct agreed walkthroughs, document review, evidence validation and sample testing. I maintain evidence, issue and decision logs. Client information is kept in the agreed secure engagement repository and is not placed in the public portfolio.
 
 ## 6. Factual validation and reporting
 
-I discuss factual observations with the relevant process owners and record their responses. The report distinguishes confirmed findings, open exceptions, evidence limitations and improvement opportunities. It states the assessment period, legal cut-off date, scope, sample limitations, exclusions and areas not tested.
+The report distinguishes confirmed findings, open exceptions, evidence limitations and improvement opportunities. It states the engagement type, mandate, assessment period, legal cut-off date, scope, sample limitations, exclusions and areas not tested.
+
+An audit report is not a government certificate, regulator approval or guarantee of compliance. It records the work and conclusions within the agreed scope.
 
 ## 7. Remediation and closure
 
-Management decides and owns remediation actions, owners and target dates. If follow-up is included, I review closure evidence and record the result. Any additional implementation or retesting outside the agreed scope is handled through an approved change or separate engagement.
+Management owns remediation actions, owners and target dates. If follow-up is included, I review closure evidence and record the result. Additional implementation or retesting outside the agreed scope requires approval or a separate engagement.
 
 ## Possible outputs
 
