@@ -62,7 +62,7 @@ The C-01 to C-06 references are internal audit criteria. The legal references be
 - [Digital Personal Data Protection Act, 2023 — India Code PDF](https://www.indiacode.nic.in/bitstream/123456789/22037/1/a2023-22.pdf)
 - [Digital Personal Data Protection Rules, 2025 — Gazette of India, 13 November 2025](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf)
 - [DPDP Act commencement notification G.S.R. 843(E), 13 November 2025](https://egazette.gov.in/WriteReadData/2025/267647.pdf)
-- [DPDP Rules corrigendum G.S.R. 892(E), 10 December 2025](https://indiacode.ecourtsindia.com/rules/corrigendum-to-digital-personal-data-protection-rules-2025-d95eb25b/)
+- [DPDP Rules corrigendum G.S.R. 892(E), 10 December 2025](https://egazette.gov.in/WriteReadData/2025/268455.pdf)
 - [DPDP Act Removal of Difficulties Order, 2026, S.O. 5458(E)](https://egazette.gov.in/WriteReadData/2026/276885.pdf)
 
 **Maintenance note:** This matrix incorporates the Act, Rules, G.S.R. 892(E), G.S.R. 843(E) and S.O. 5458(E) available as at the stated legal cut-off date. Before using it for a later audit, check for subsequent Gazette notifications, amendments, directions, sector-specific requirements and relevant court decisions.
