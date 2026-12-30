@@ -1,9 +1,9 @@
 # Engagement Experience
 
-I have completed six company audit engagements. I do not disclose client identities, client reports, engagement records, raw evidence or client-specific findings in this public portfolio because of confidentiality obligations and signed NDAs.
+My DPDP and GDPR work covers privacy governance, data inventory, processing activity reviews, third-party oversight, control assessment, evidence review, audit findings and remediation planning.
 
-My experience is discussed at a high level here. I share specific scope, responsibilities, activities, evidence reviewed, findings and outcomes only when they are supported by engagement records and disclosure is permitted.
+I focus on understanding how personal data is collected, used, shared, retained and protected; checking whether documented processes are supported by evidence; and presenting practical actions that help organisations strengthen privacy governance and control implementation.
 
-The audit methodology, execution approach and working templates in this repository show how I structure an assessment. They should not be read as claims that every listed activity or deliverable was part of each of my six engagements.
+Client identities, engagement records, raw evidence and client-specific details are not published in this portfolio. The materials in this repository present my professional approach, reusable audit methods and portfolio workpaper formats.
 
 For a discussion about relevant experience, please contact me through [LinkedIn](https://www.linkedin.com/in/infosecashish).
