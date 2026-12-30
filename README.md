@@ -1,66 +1,72 @@
 # DPDP Compliance Audit & Assurance
 
 **Ashish Kumar Jha**  
-DPDP & GDPR Auditor | Privacy, Cybersecurity, Risk & Compliance
+**External DPDP & GDPR Auditor | Privacy, Cybersecurity, Risk & Compliance**
 
-This is my professional portfolio. It gives an overview of my experience, the way I conduct audits and the working documents I use during an assessment. I work with organisations on DPDP and GDPR audits, privacy readiness and remediation planning.
-
-The detailed guides, legal matrix and worked assessment in this repository are DPDP-focused. GDPR is part of my professional experience; each GDPR engagement is scoped and assessed separately against the GDPR and applicable national law. This repository is not presented as a complete GDPR control library or a completed GDPR audit report.
+This is my professional audit portfolio. It presents my experience, audit approach and working documents for DPDP and GDPR assessments.
 
 ## Professional snapshot
 
-- 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery.
-- I have completed six company audit engagements. Client identities and confidential engagement details are not disclosed in this public portfolio.
-- Professional credentials: PMP; ISO/IEC 27001 Lead Auditor; ISO/IEC 42001 Lead Implementer and Lead Auditor; SAFe certification.
-- Areas I work on include privacy governance, data inventory, third-party oversight, control assessment, evidence review, audit findings and remediation planning.
+- 12+ years across IT infrastructure, cybersecurity, risk, compliance and project delivery.
+- Six company audit engagements. Client identities and confidential engagement details are withheld under confidentiality obligations and signed NDAs.
+- Experience in privacy governance, data inventory, third-party oversight, control assessment, evidence review, audit findings and remediation planning.
 
-## Explore my portfolio
+## Professional credentials
+
+- Project Management Professional (PMP) – Project Management Institute.
+- ISO/IEC 27001:2022 Information Security Management System Lead Auditor.
+- ISO/IEC 42001:2023 Artificial Intelligence Management System Lead Auditor.
+- WDTD ISO/IEC 42001 Lead Implementer.
+- Certified AI Security Specialist (CAISS).
+- Certified GDPR Lead Implementer.
+- Certified NIST CSF 2.0 Lead Implementer.
+- WDTD Certified Artificial Intelligence Trust Leader (AITL).
+
+## Important distinction: internal audit and independent statutory data audit
+
+An **internal audit** is part of an organisation's internal assurance programme. It may be performed by the organisation's own audit team or outsourced to an external consultant. An external consultant can therefore conduct an internal audit when formally engaged under the organisation's internal audit mandate, with the agreed reporting line, scope and oversight.
+
+A consultant's external employment status does not automatically make the assignment an independent statutory data audit. The purpose, mandate, reporting arrangements, objectivity and applicable legal requirement determine the nature of the engagement.
+
+Under **Section 10(2)(b) of the DPDP Act, 2023**, a Significant Data Fiduciary is required to appoint an independent data auditor to carry out a data audit. This is a specific statutory requirement for a Significant Data Fiduciary. It is distinct from an internal audit conducted by an outsourced consultant. Do not describe an ordinary external DPDP assessment or internal audit as the statutory independent data audit unless the appointment and statutory requirements are actually met.
+
+## No government certification
+
+A DPDP audit or assessment report does not automatically result in a government certificate, regulator approval or formal certification. The report records the work performed, evidence reviewed, findings, limitations and recommendations within the agreed scope. The organisation remains responsible for its compliance obligations and remediation. This portfolio does not claim government accreditation or authority to issue statutory certification.
+
+## Explore the portfolio
 
 | Section | What it contains |
 |---|---|
-| [01 – About the Auditor](01-about-the-auditor/README.md) | My background, experience and areas of work |
-| [02 – Audit Methodology](02-audit-methodology/README.md) | How I plan and carry out DPDP/GDPR assessments |
-| [03 – Audit Execution](03-audit-execution/README.md) | Audit planning, evidence requests and control testing |
+| [01 – About the Auditor](01-about-the-auditor/README.md) | Background, credentials and areas of work |
+| [02 – Audit Methodology](02-audit-methodology/README.md) | Audit approach, independence and assessment criteria |
+| [03 – Audit Execution](03-audit-execution/README.md) | Planning, evidence requests and control testing |
 | [04 – Audit Toolkit](04-audit-toolkit/README.md) | Registers and working templates |
 | [05 – Sample Deliverables](05-sample-deliverables/README.md) | Report structure and finding format |
-| [06 – Engagement Experience](06-engagement-experience/README.md) | An overview of my audit engagement experience |
-| [07 – Engagement Process](07-engagement-process/README.md) | What clients can expect when working with me |
-| [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Practical approaches for data mapping, vendors, consent, retention, evidence, incidents and audit planning |
-| [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | One process from scope and legal criteria through evidence, testing and reporting |
-| [10 – Completed Practical Workpapers](10-completed-practical-workpapers/README.md) | Completed portfolio workpapers, control-to-evidence matrix, testing registers and a specimen report format |
-
-## Find answers by audit topic
-
-| If you want to understand... | Start here |
-|---|---|
-| How I identify personal data and map data flows | [Telecom data mapping and processing register](08-practical-audit-guides/01-telecom-data-mapping-and-processing-register.md) |
-| How I assess vendors, processors and DPAs | [Vendor and processor assessment](08-practical-audit-guides/02-vendor-and-processor-assessment.md) |
-| How I test consent, withdrawal, retention and rights requests | [Consent, retention and rights testing](08-practical-audit-guides/03-consent-retention-and-rights-testing.md) |
-| How I validate evidence and write findings | [Evidence validation and audit findings](08-practical-audit-guides/04-evidence-validation-and-audit-findings.md) |
-| How I plan a focused two-week assessment | [Two-week risk-based audit plan](08-practical-audit-guides/05-two-week-risk-based-audit-plan.md) |
-| How I review personal data breach handling | [Personal data breach review](08-practical-audit-guides/06-personal-data-breach-review.md) |
-| How I link legal criteria, evidence, testing and findings | [Control-to-evidence matrix](10-completed-practical-workpapers/control-to-evidence-matrix.csv) |
-| How a completed assessment report is structured | [Sample assessment report](10-completed-practical-workpapers/sample-assessment-report.md) |
+| [06 – Engagement Experience](06-engagement-experience/README.md) | Audit engagement experience |
+| [07 – Engagement Process](07-engagement-process/README.md) | Client engagement and delivery process |
+| [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Data mapping, vendors, consent, retention, evidence and audit planning |
+| [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | A process walkthrough from scope to reporting |
+| [10 – Completed Practical Workpapers](10-completed-practical-workpapers/README.md) | Portfolio workpapers and specimen report format |
 
 ## How I conduct an assessment
 
-1. Understand the organisation, its services, data flows and the reason for the assessment.
-2. Agree the scope, applicable requirements, people to involve and evidence to be reviewed.
-3. Review relevant policies, records, contracts and process documents.
-4. Speak with process owners and check how controls work in practice.
-5. Record gaps with the relevant requirement, evidence and risk.
-6. Discuss findings and practical recommendations with management.
-7. Agree action owners and timelines, and follow up on progress where this is part of the engagement.
+1. Understand the organisation, its services, data flows and purpose of the review.
+2. Confirm whether the engagement is an internal audit, external assessment, readiness review or statutory independent data audit.
+3. Agree the scope, applicable requirements, reporting line, independence safeguards and evidence requirements.
+4. Review relevant policies, records, contracts and process documents.
+5. Walk through processes and test selected controls using evidence.
+6. Record findings with the relevant criteria, evidence and risk.
+7. Report conclusions and limitations clearly; agree management actions and follow-up where in scope.
 
-I adjust the assessment to the organisation's business, processing activities and agreed scope. I do not treat a policy document alone as proof that a control is working.
+I assess DPDP and GDPR separately against the provisions, rules, commencement dates and national requirements applicable to the organisation and review period.
 
-## Confidentiality and NDA
+## Confidentiality
 
-I have completed six company audit engagements. Client identities, client reports, engagement records, raw evidence, system identifiers and client-specific findings are not disclosed in this public portfolio because of confidentiality obligations and signed NDAs. The workpapers in Sections 09 and 10 demonstrate my audit approach, workpaper structure and the level of analysis used in practice. Their organisation labels, identifiers, records, evidence references, values and outcomes are not client data, are not extracts from any client's report and must not be treated as evidence of any client's compliance status. The audit approach and subject matter reflect my professional experience. All figures, sample sizes, identifiers, records, evidence references and outcomes shown in the portfolio workpapers are independently created portfolio demonstration values. They are not client data, client evidence, extracts from client reports, or values copied, changed or derived from client records. They do not represent the results or compliance status of any client.
+I have completed six company audit engagements. Client identities, reports, engagement records, raw evidence, system identifiers and client-specific findings are not disclosed because of confidentiality obligations and signed NDAs. Portfolio workpapers contain independently created portfolio demonstration values, not client data or client audit results. They demonstrate my audit approach and workpaper structure and must not be treated as evidence of any client's compliance status.
 
 ## Contact
 
 - LinkedIn: [Ashish Kumar Jha](https://www.linkedin.com/in/infosecashish)
 - GitHub: [ashishdatasec](https://github.com/ashishdatasec)
-
-If you would like to discuss an assessment, you can contact me through LinkedIn.
+- Email: ashish@infosecashish.com
