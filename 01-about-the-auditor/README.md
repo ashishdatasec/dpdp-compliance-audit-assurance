@@ -4,21 +4,20 @@
 
 I am Ashish Kumar Jha, with 12+ years of experience across IT infrastructure, cybersecurity, risk, compliance and project delivery. My privacy work includes DPDP and GDPR audit and readiness assignments.
 
-I have completed six company audit engagements. Client identities, reports, internal records, raw evidence and engagement-specific findings are withheld because of confidentiality obligations and signed NDAs.
-
 ## Professional credentials
 
-- Project Management Professional (PMP) – Project Management Institute.
-- ISO/IEC 27001 Lead Auditor.
-- ISO/IEC 42001 Lead Auditor.
-- ISO/IEC 42001 Lead Implementer.
-- SAFe 6.0 Agilist.
-- GDPR Lead Implementer.
-- DPDP Lead Implementer.
-- Certified AI Security Specialist (CAISS).
-- NIST CSF 2.0 Lead Implementer.
+- Project Management Professional (PMP) – Project Management Institute (PMI).
+- ISO/IEC 27001:2022 Information Security Management System Lead Auditor – Exemplar Global-certified training.
+- ISO/IEC 42001:2023 Artificial Intelligence Management System Lead Auditor – Exemplar Global-certified training.
+- WDTD ISO/IEC 42001 Lead Implementer – World Digital Trust & Development.
+- Certified AI-Empowered SAFe Agilist – Scaled Agile.
+- Certified GDPR Lead Implementer – Hemang Doshi Academy.
+- Certified NIST CSF 2.0 Lead Implementer – Hemang Doshi Academy.
+- Certified AI Security Specialist (CAISS) – AMPCUS Cyber.
+- DPDP Act 2025 Implementation Training – Ministry of Security (MOS).
 
-Credential titles are stated as held and supplied by me. The exact award wording, certification body and validity details should be checked against the original certificates where formal verification is required.
+The ISO/IEC 27001 and ISO/IEC 42001 Lead Auditor records state that the courses are certified by Exemplar Global for training. The DPDP Act 2025 record is an implementation training certificate, not a credential titled DPDP Lead Implementer.
+
 ## Areas of work
 
 - External DPDP and GDPR assessments and audits.
