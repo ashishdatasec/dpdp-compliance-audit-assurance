@@ -1,4 +1,4 @@
-# DPDP & GDPR Audit Portfolio
+# DPDP Compliance Audit & Assurance
 
 **Ashish Kumar Jha**  
 DPDP & GDPR Auditor | Privacy, Cybersecurity, Risk & Compliance
