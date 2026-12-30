@@ -8,22 +8,22 @@ This is my professional audit portfolio. It presents my experience, audit approa
 ## Professional snapshot
 
 - 12+ years across IT infrastructure, cybersecurity, risk, compliance and project delivery.
-- Six company audit engagements. Client identities and confidential engagement details are withheld under confidentiality obligations and signed NDAs.
 - Experience in privacy governance, data inventory, third-party oversight, control assessment, evidence review, audit findings and remediation planning.
 
 ## Professional credentials
 
-- Project Management Professional (PMP) – Project Management Institute.
-- ISO/IEC 27001 Lead Auditor.
-- ISO/IEC 42001 Lead Auditor.
-- ISO/IEC 42001 Lead Implementer.
-- SAFe 6.0 Agilist.
-- GDPR Lead Implementer.
-- DPDP Lead Implementer.
-- Certified AI Security Specialist (CAISS).
-- NIST CSF 2.0 Lead Implementer.
+- Project Management Professional (PMP) – Project Management Institute (PMI).
+- ISO/IEC 27001:2022 Information Security Management System Lead Auditor – Exemplar Global-certified training.
+- ISO/IEC 42001:2023 Artificial Intelligence Management System Lead Auditor – Exemplar Global-certified training.
+- WDTD ISO/IEC 42001 Lead Implementer – World Digital Trust & Development.
+- Certified AI-Empowered SAFe Agilist – Scaled Agile.
+- Certified GDPR Lead Implementer – Hemang Doshi Academy.
+- Certified NIST CSF 2.0 Lead Implementer – Hemang Doshi Academy.
+- Certified AI Security Specialist (CAISS) – AMPCUS Cyber.
+- DPDP Act 2025 Implementation Training – Ministry of Security (MOS).
 
-Credential titles are stated as held and supplied by me. The exact award wording, certification body and validity details should be checked against the original certificates where formal verification is required.
+The ISO/IEC 27001 and ISO/IEC 42001 Lead Auditor records state that the courses are certified by Exemplar Global for training. The DPDP Act 2025 record is an implementation training certificate, not a credential titled DPDP Lead Implementer.
+
 ## Important distinction: internal audit and independent statutory data audit
 
 An **internal audit** is part of an organisation's internal assurance programme. It may be performed by the organisation's own audit team or outsourced to an external consultant. An external consultant can therefore conduct an internal audit when formally engaged under the organisation's internal audit mandate, with the agreed reporting line, scope and oversight.
@@ -65,7 +65,7 @@ I assess DPDP and GDPR separately against the provisions, rules, commencement da
 
 ## Confidentiality
 
-I have completed six company audit engagements. Client identities, reports, engagement records, raw evidence, system identifiers and client-specific findings are not disclosed because of confidentiality obligations and signed NDAs. Portfolio workpapers contain independently created portfolio demonstration values, not client data or client audit results. They demonstrate my audit approach and workpaper structure and must not be treated as evidence of any client's compliance status.
+Client identities, reports, engagement records, raw evidence, system identifiers and client-specific findings are not disclosed in this public portfolio because of confidentiality obligations. Portfolio workpapers contain independently created portfolio demonstration values, not client data or client audit results. They demonstrate my audit approach and workpaper structure and must not be treated as evidence of any client's compliance status.
 
 ## Contact
 
