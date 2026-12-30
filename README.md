@@ -30,7 +30,7 @@ An **internal audit** is part of an organisation's internal assurance programme.
 
 A consultant's external employment status does not automatically make the assignment an independent statutory data audit. The purpose, mandate, reporting arrangements, objectivity and applicable legal requirement determine the nature of the engagement.
 
-Under **Section 10(2)(b) of the DPDP Act, 2023**, a Significant Data Fiduciary is required to appoint an independent data auditor to carry out a data audit. This is a specific statutory requirement for a Significant Data Fiduciary. It is distinct from an internal audit conducted by an outsourced consultant. Do not describe an ordinary external DPDP assessment or internal audit as the statutory independent data audit unless the appointment and statutory requirements are actually met.
+Under **Section 10(2)(b) of the DPDP Act, 2023**, a Significant Data Fiduciary is required to appoint an independent data auditor to carry out a data audit. This provision is scheduled to commence on **13 May 2027**; it is not yet in force as at 30 December 2026. It is a specific statutory requirement for a Significant Data Fiduciary. It is distinct from an internal audit conducted by an outsourced consultant. Do not describe an ordinary external DPDP assessment or internal audit as the statutory independent data audit unless the appointment and statutory requirements are actually met.
 
 ## No government certification
 
@@ -49,7 +49,7 @@ A DPDP audit or assessment report does not automatically result in a government 
 | [07 – Engagement Process](07-engagement-process/README.md) | Client engagement and delivery process |
 | [08 – Practical Audit Guides](08-practical-audit-guides/README.md) | Data mapping, vendors, consent, retention, evidence and audit planning |
 | [09 – End-to-End Worked Example](09-end-to-end-worked-example/README.md) | A process walkthrough from scope to reporting |
-| [10 – Completed Practical Workpapers](10-completed-practical-workpapers/README.md) | Portfolio workpapers and specimen report format |
+| [10 – Portfolio Audit Workpapers](10-completed-practical-workpapers/README.md) | Portfolio workpapers and specimen report format |
 
 ## How I conduct an assessment
 
