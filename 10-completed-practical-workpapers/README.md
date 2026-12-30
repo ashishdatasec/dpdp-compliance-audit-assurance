@@ -1,6 +1,6 @@
 # Portfolio Audit Workpapers
 
-This section turns the methodology and end-to-end walkthrough into structured portfolio workpapers. They demonstrate how I connect criteria, controls, evidence, samples, test results, exceptions, findings and reporting. It shows how I connect criteria, controls, evidence, samples, test results, exceptions, findings and reporting.
+This section turns the methodology and end-to-end walkthrough into structured portfolio workpapers. They demonstrate how I connect criteria, controls, evidence, samples, test results, exceptions, findings and reporting.
 
 **Confidentiality note:** Client identities, reports, engagement records, raw evidence and client-specific findings are not disclosed because of confidentiality obligations and signed NDAs. All figures, sample sizes, organisation labels, records, users, providers, evidence references, test results and outcomes shown in these workpapers are independently created portfolio examples. They are not client data, client evidence, extracts from client reports, or values copied, changed or derived from client records. They do not represent the results or compliance status of any client.
 
